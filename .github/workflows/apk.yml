@@ -34,15 +34,21 @@ jobs:
         run: cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon
       - name: Renommer
         run: cp android/app/build/outputs/apk/debug/app-debug.apk carnet-recettes.apk
+      - name: Version ordi (un seul fichier HTML)
+        run: python3 scripts/version-ordi.py www/index.html www/recettes.json carnet-recettes-ordi.html
       - uses: actions/upload-artifact@v4
         with:
           name: carnet-recettes-apk
-          path: carnet-recettes.apk
+          path: |
+            carnet-recettes.apk
+            carnet-recettes-ordi.html
       - name: Publier dans la release « derniere »
         uses: softprops/action-gh-release@v2
         with:
           tag_name: derniere
           name: Dernière version de l'appli
-          body: "APK à installer sur Android : télécharge carnet-recettes.apk depuis ton téléphone, puis ouvre-le (autorise l'installation depuis cette source si Android le demande)."
-          files: carnet-recettes.apk
+          body: "Téléphone : télécharge carnet-recettes.apk et ouvre-le (autorise l'installation si Android le demande). Ordi : télécharge carnet-recettes-ordi.html et ouvre-le dans ton navigateur (marche hors ligne)."
+          files: |
+            carnet-recettes.apk
+            carnet-recettes-ordi.html
           make_latest: true
