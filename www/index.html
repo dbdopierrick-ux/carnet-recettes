@@ -344,7 +344,7 @@ const DEFAULT_RECENT={};
 ['salade-de-lentilles-mangue-et-saumon-fume','wrap-poulet-curry-et-mangue','salade-de-pates-jambon-de-pays-melon-et-mozza','tarte-fine-a-la-tomate-et-a-la-moutarde','croque-monsieur','parmentier-de-legumes','cari-poulet-aux-pommes-de-terre','riz-cantonais-maison','rougail-boucane','colin-en-papillote-citron-et-petits-legumes','couscous-poulet-legumes','poulet-curry-coco-et-ananas','chili-creole','porc-au-caramel','roti-de-porc-miel-moutarde','colin-creme-moutarde-et-haricots-verts','veloute-de-petits-pois-a-la-menthe','carottes-rapees-au-citron','concombres-a-la-creme','gateau-a-la-banane','clafoutis-aux-fruits','salade-de-fruits-exotiques'].forEach(i=>DEFAULT_RECENT[i]='2026-12-02');
 ST.recent={...DEFAULT_RECENT};
 let view='carnet',cat='Tout',menuShop='all',frCat='repas';
-let db=null,dbState='wait';
+let db=null,dbState=(window.claude&&window.claude.use)?'wait':'local';
 
 function rebuild(){
   const m=new Map();
@@ -456,9 +456,22 @@ function renderCarnet(){
     if((r.s||'')!==lastS){lastS=r.s||'';if(lastS)h+=`<div class="sub">${esc(lastS)}</div>`}
     h+=rowHTML(r);
   }
+  h+=`<details class="box" style="margin-top:28px"><summary><b>Sauvegarde et transfert</b></summary>
+  <p class="note">${dbState==='on'?'Tes recettes ajoutées et tes réglages sont sauvegardés en ligne sur ton compte Claude.':'Tes recettes ajoutées et tes réglages sont gardés sur cet appareil.'} Pour les passer sur un autre appareil (ordi, téléphone), copie ta sauvegarde ici puis colle-la là-bas.</p>
+  <div class="bar"><button class="btn alt sm" id="exp">Copier ma sauvegarde</button>${IN_CLAUDE?'':'<button class="btn alt sm" id="dlb">Télécharger le fichier</button>'}</div>
+  <label class="f" for="imp">Coller une sauvegarde</label><textarea class="fi" id="imp" style="min-height:80px" placeholder="Colle ici le texte copié sur l'autre appareil"></textarea>
+  <div class="bar"><button class="btn sm" id="impb">Importer</button></div></details>`;
   $('#main').innerHTML=h;
 }
-
+const backup=()=>JSON.stringify({app:'carnet-recettes',v:1,date:today(),recettes:OVR,reglages:ST});
+async function importBackup(txt){
+  let o;try{o=JSON.parse(txt)}catch(e){toast('Ce texte n\'est pas une sauvegarde valide');return}
+  if(!o||o.app!=='carnet-recettes'){toast('Ce texte n\'est pas une sauvegarde du carnet');return}
+  const rec=o.recettes||{};let n=0;
+  for(const[id,r]of Object.entries(rec)){OVR[id]=r;n++;if(db){try{await db.doc('recettes/'+id).set(r)}catch(e){}}}
+  if(o.reglages){const g=o.reglages;ST.recent={...ST.recent,...(g.recent||{})};ST.serv={...(ST.serv||{}),...(g.serv||{})};if(g.nb)ST.nb=g.nb;if(g.menu)ST.menu=g.menu;if(g.fridge)ST.fridge=g.fridge}
+  rebuild();saveState();render();toast(n+' recette'+(n>1?'s':'')+' importée'+(n>1?'s':''));
+}
 
 /* Portions */
 function basePortions(r){const m=(r.m||'').match(/(\d+)\s*(personnes?|verres?|parts?|petits verres?)/i);return m?{n:+m[1],u:/verre/i.test(m[2])?'verre':'pers.'}:null}
@@ -749,7 +762,7 @@ document.addEventListener('click',async e=>{
   if(ds.cat){cat=ds.cat;render();return}
   if(t.id==='add'){editRecipe(null);return}
   if(t.id==='exp'){try{await navigator.clipboard.writeText(backup());toast('Sauvegarde copiée')}catch(err){$('#imp').value=backup();$('#imp').select();toast('Copie bloquée : sélectionne le texte et copie-le')}return}
-  if(t.id==='dl'){try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([backup()],{type:'application/json'}));a.download='carnet-sauvegarde-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()}catch(err){}toast('Si rien ne se télécharge, utilise « Copier ma sauvegarde »');return}
+  if(t.id==='dlb'){try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([backup()],{type:'application/json'}));a.download='carnet-sauvegarde-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()}catch(err){}toast('Si rien ne se télécharge, utilise « Copier ma sauvegarde »');return}
   if(t.id==='impb'){importBackup($('#imp').value.trim());return}
   if(ds.edit){editRecipe(ds.edit);return}
   if(ds.del){
