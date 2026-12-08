@@ -385,7 +385,7 @@ let saveT=null;
 function saveState(){
   lsSave();
   clearTimeout(saveT);
-  saveT=setTimeout(()=>{ if(db) db.doc('etat/reglages').set(JSON.parse(JSON.stringify(ST))).catch(e=>toast('Sauvegarde impossible : '+e.message)); },700);
+  saveT=setTimeout(()=>{ saveT=null; if(db) db.doc('etat/reglages').set(JSON.parse(JSON.stringify(ST))).catch(e=>toast('Sauvegarde impossible : '+e.message)); },700);
 }
 async function saveRecipe(r){
   const o={t:r.t,c:r.c,s:r.s||'',g:r.g||[],m:r.m||'',d:r.d||[],ing:r.ing||[],prep:r.prep||[],n:r.n||[],maj:today()};
@@ -398,24 +398,68 @@ async function deleteRecipe(id){
 }
 const IN_CLAUDE=!!(window.claude&&window.claude.use);
 const REMOTE_JSON='';/* URL publique de recettes.json (GitHub Pages), pour recevoir les nouvelles recettes sans réinstaller */
-async function initDb(){
-  if(!IN_CLAUDE){dbState='local';render();return}
+/* Foyer : synchronisation en famille hors de Claude (Firebase), avec un code secret partagé */
+const FIREBASE_CONFIG=null;
+const FKEY='carnet-foyer';
+const getFoyer=()=>{try{return localStorage.getItem(FKEY)||''}catch(e){return''}};
+const setFoyer=c=>{try{c?localStorage.setItem(FKEY,c):localStorage.removeItem(FKEY)}catch(e){}};
+function newCode(){const A='ABCDEFGHJKMNPQRSTUVWXYZ23456789';const r=new Uint32Array(12);crypto.getRandomValues(r);let c='';r.forEach((x,i)=>{c+=A[x%A.length];if(i%4===3&&i<11)c+='-'});return 'FOYER-'+c}
+let unsub=[];
+function loadFB(){return new Promise((ok,ko)=>{if(window.FB)return ok();const sc=document.createElement('script');sc.src='firebase.js';sc.onload=()=>ok();sc.onerror=()=>ko(new Error('firebase'));document.head.appendChild(sc)})}
+let fsdb=null;
+async function foyerDb(code){
+  await loadFB();const F=window.FB;
+  if(!fsdb){const app=F.initializeApp(FIREBASE_CONFIG);try{fsdb=F.initializeFirestore(app,{localCache:F.persistentLocalCache({tabManager:F.persistentMultipleTabManager()})})}catch(e){fsdb=F.initializeFirestore(app,{})}}
+  const P=p=>['foyers',code,...p.split('/')];
+  const wrap=s=>({exists:s.exists(),data:()=>s.data(),metadata:s.metadata});
+  return{
+    doc:p=>({set:o=>F.setDoc(F.doc(fsdb,...P(p)),o),get:async()=>wrap(await F.getDoc(F.doc(fsdb,...P(p)))),
+      onSnapshot:(cb,er)=>F.onSnapshot(F.doc(fsdb,...P(p)),s=>cb(wrap(s)),er)}),
+    collection:p=>({onSnapshot:(cb,er)=>F.onSnapshot(F.collection(fsdb,...P(p)),s=>cb({metadata:s.metadata,docs:s.docs.map(d=>({id:d.id,data:()=>d.data()}))}),er)})
+  };
+}
+async function initDb(mode){
+  unsub.forEach(f=>{try{f()}catch(e){}});unsub=[];
+  if(!IN_CLAUDE){
+    const code=getFoyer();
+    if(!code||!FIREBASE_CONFIG){db=null;dbState='local';render();return}
+    dbState='wait';render();
+    try{db=await foyerDb(code)}catch(e){db=null;dbState='local';toast('Synchronisation indisponible (pas de réseau ?)');render();return}
+  }else{
+    try{db=await window.claude.use('db')}catch(e){db=null}
+  }
   const t=setTimeout(()=>{if(dbState==='wait'){dbState='off';render()}},10000);
-  try{
-    db=await window.claude?.use?.('db');
-  }catch(e){db=null}
   if(!db){clearTimeout(t);dbState='off';render();return}
+  const localOVR={...OVR},localST=JSON.parse(JSON.stringify(ST));let first=true;
   try{
-    db.collection('recettes').onSnapshot(snap=>{
+    const u1=db.collection('recettes').onSnapshot(async snap=>{
       if(snap.metadata&&snap.metadata.fromCache&&!snap.docs.length)return;
       const o={};snap.docs.forEach(d=>{o[d.id]={...d.data()}});
+      if(first&&mode&&!(snap.metadata&&snap.metadata.fromCache)){first=false;
+        for(const[id,r]of Object.entries(localOVR))if(!o[id]){o[id]=r;try{await db.doc('recettes/'+id).set(r)}catch(e){}}}
       OVR=o;rebuild();lsSave();clearTimeout(t);dbState='on';
-      if(!editing) render();
+      if(!editing&&!busy()) render();
     },e=>{dbState='off';render()});
+    if(typeof u1==='function')unsub.push(u1);
     const s=await db.doc('etat/reglages').get();
     if(s.exists){const d=s.data();ST={...ST,...JSON.parse(JSON.stringify(d))}}
-    clearTimeout(t);dbState='on';render();
+    else if(mode){ST=localST;db.doc('etat/reglages').set(JSON.parse(JSON.stringify(ST))).catch(()=>{})}
+    lsSave();clearTimeout(t);dbState='on';render();
+    const dref=db.doc('etat/reglages');
+    if(dref.onSnapshot){const u2=dref.onSnapshot(sn=>{
+      if(!sn.exists||(sn.metadata&&sn.metadata.hasPendingWrites)||saveT)return;
+      ST={...ST,...JSON.parse(JSON.stringify(sn.data()))};lsSave();if(!editing&&!busy())render()},()=>{});if(typeof u2==='function')unsub.push(u2)}
   }catch(e){clearTimeout(t);dbState='off';render()}
+}
+const busy=()=>{const a=document.activeElement;return a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.type!=='checkbox'};
+function foyerHTML(){
+  if(IN_CLAUDE)return'';
+  const code=getFoyer();
+  if(!FIREBASE_CONFIG)return'';
+  if(code)return `<div class="box" id="foyer"><b>Partage en famille : activé</b><p class="note">Code du foyer : <b style="user-select:all">${esc(code)}</b>. Les recettes ajoutées, le menu, la liste de courses et le frigo sont partagés avec les appareils qui ont ce code. ${dbState==='on'?'Synchronisé.':dbState==='wait'?'Connexion…':'Hors ligne : ça se synchronisera au retour du réseau.'}</p><div class="bar"><button class="btn alt sm" id="fcopy">Copier le code</button><button class="btn alt sm" id="fquit">Quitter le foyer</button></div></div>`;
+  return `<div class="box" id="foyer"><b>Partage en famille</b><p class="note">Crée un foyer sur ton appareil, puis saisis son code sur les autres (téléphone de ta femme, ordi). Sans code, tout reste sur cet appareil.</p>
+  <div class="bar"><button class="btn cur sm" id="fnew">Créer un foyer</button></div>
+  <div class="fr"><input class="fi" id="fcode" placeholder="FOYER-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters"><button class="btn sm" id="fjoin">Rejoindre</button></div></div>`;
 }
 let editing=false;
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2600)}
@@ -448,7 +492,7 @@ function rowHTML(r,extra=''){
   return `<button class="row" data-open="${esc(r.id)}"><span><b>${esc(r.t)}</b><small>${esc(r.m||'')}</small>${extra}</span>${isRecent(r.id)?'<span class="tag">fait récemment</span>':''}</button>`;
 }
 function syncNote(){
-  if(dbState==='on'||dbState==='local')return '';
+  if(dbState==='on'||dbState==='local'||!IN_CLAUDE)return '';
   if(dbState==='wait')return '<p class="note">Connexion à la sauvegarde…</p>';
   return '<div class="box note">La sauvegarde en ligne n\'est pas disponible ici : tes ajouts restent sur cet appareil. Ouvre l\'appli depuis claude.ai, connecté, pour qu\'ils soient gardés partout.</div>';
 }
@@ -459,7 +503,7 @@ function renderSearch(q){
 }
 function renderCarnet(){
   const counts={};RECIPES.forEach(r=>counts[r.c]=(counts[r.c]||0)+1);
-  let h=syncNote()+`<div class="bar"><button class="btn cur" id="add">+ Ajouter une recette</button><span class="note">Touche une recette pour l'ouvrir.</span></div>`;
+  let h=syncNote()+`<div class="bar"><button class="btn cur" id="add">+ Ajouter une recette</button>${!IN_CLAUDE&&FIREBASE_CONFIG?`<button class="btn alt" id="gofoyer">${getFoyer()?'Foyer partagé ✓':'Partager en famille'}</button>`:''}</div>`;
   h+=`<div class="chips">${['Tout',...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" data-cat="${esc(c)}">${esc(c)}${c!=='Tout'?' · '+(counts[c]||0):''}</button>`).join('')}</div>`;
   const inCat=RECIPES.filter(r=>cat==='Tout'||r.c===cat);
   const subs=[...new Set(inCat.map(r=>r.s).filter(Boolean))];
@@ -480,6 +524,7 @@ function renderCarnet(){
     h+=rowHTML(r);
   }
   if(!shown)h+='<p class="empty">Aucune recette avec ces filtres.</p>';
+  h+=foyerHTML();
   h+=`<details class="box" style="margin-top:28px"><summary><b>Sauvegarde et transfert</b></summary>
   <p class="note">${dbState==='on'?'Tes recettes ajoutées et tes réglages sont sauvegardés en ligne sur ton compte Claude.':'Tes recettes ajoutées et tes réglages sont gardés sur cet appareil.'} Pour les passer sur un autre appareil (ordi, téléphone), copie ta sauvegarde ici puis colle-la là-bas.</p>
   <div class="bar"><button class="btn alt sm" id="exp">Copier ma sauvegarde</button>${IN_CLAUDE?'':'<button class="btn alt sm" id="dlb">Télécharger le fichier</button>'}</div>
@@ -805,6 +850,11 @@ document.addEventListener('click',async e=>{
   if(t.id==='add'){editRecipe(null);return}
   if(t.id==='exp'){try{await navigator.clipboard.writeText(backup());toast('Sauvegarde copiée')}catch(err){$('#imp').value=backup();$('#imp').select();toast('Copie bloquée : sélectionne le texte et copie-le')}return}
   if(t.id==='dlb'){try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([backup()],{type:'application/json'}));a.download='carnet-sauvegarde-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()}catch(err){}toast('Si rien ne se télécharge, utilise « Copier ma sauvegarde »');return}
+  if(t.id==='gofoyer'){const f=$('#foyer');if(f)f.scrollIntoView({behavior:'smooth',block:'center'});return}
+  if(t.id==='fnew'){const c=newCode();setFoyer(c);await initDb('create');toast('Foyer créé : donne le code aux autres appareils');return}
+  if(t.id==='fjoin'){const c=($('#fcode').value||'').trim().toUpperCase().replace(/\s+/g,'');if(c.length<12){toast('Code trop court');return}setFoyer(c);await initDb('join');toast('Foyer rejoint');return}
+  if(t.id==='fcopy'){try{await navigator.clipboard.writeText(getFoyer());toast('Code copié')}catch(e){toast('Sélectionne le code et copie-le')}return}
+  if(t.id==='fquit'){setFoyer('');await initDb();toast('Tu as quitté le foyer : tes données restent sur cet appareil');return}
   if(t.id==='impb'){importBackup($('#imp').value.trim());return}
   if(ds.edit){editRecipe(ds.edit);return}
   if(ds.del){
