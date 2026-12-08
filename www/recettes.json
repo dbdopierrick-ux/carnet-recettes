@@ -20,7 +20,10 @@
 "Poivrer, saler peu : la feta est déjà salée.",
 "Laisser 2 h au frigo. Servir avec le reste de feta émiettée, la menthe ciselée et un filet d'huile d'olive."
 ],
-"id": "gazpacho-concombre-feta-et-menthe"
+"id": "gazpacho-concombre-feta-et-menthe",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Gazpacho de maïs, yaourt grec, citron et cumin",
@@ -46,7 +49,10 @@
 "n": [
 "*Astuce : faire griller les grains de service 2 min à la poêle sèche.*"
 ],
-"id": "gazpacho-de-mais-yaourt-grec-citron-et-cumin"
+"id": "gazpacho-de-mais-yaourt-grec-citron-et-cumin",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Gazpacho melon-concombre, abricots rôtis au romarin",
@@ -72,7 +78,10 @@
 "n": [
 "*Astuce : hors saison, prendre des abricots au sirop bien égouttés, 8 min au four.*"
 ],
-"id": "gazpacho-melon-concombre-abricots-rotis-au-romarin"
+"id": "gazpacho-melon-concombre-abricots-rotis-au-romarin",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Gazpacho andalou (tomate, poivron, concombre)",
@@ -96,7 +105,10 @@
 "Passer à la passoire fine pour une texture veloutée (facultatif).",
 "Laisser 2 h au frigo. Servir avec les dés gardés."
 ],
-"id": "gazpacho-andalou-tomate-poivron-concombre"
+"id": "gazpacho-andalou-tomate-poivron-concombre",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Gazpacho pastèque, tomate et basilic",
@@ -116,7 +128,10 @@
 "Mixer la pastèque, les tomates, le concombre épluché, le jus du citron vert, l'huile et une pincée de sel.",
 "Laisser 2 h au frigo. Servir avec le basilic ciselé et une pointe de piment."
 ],
-"id": "gazpacho-pasteque-tomate-et-basilic"
+"id": "gazpacho-pasteque-tomate-et-basilic",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Gazpacho mangue, concombre et citron vert",
@@ -136,7 +151,11 @@
 "Mixer la chair de la mangue, le concombre épluché, le jus du citron vert, le gingembre râpé, le lait de coco et une pincée de sel.",
 "Laisser 2 h au frigo. Servir avec la coriandre ciselée et une pointe de piment."
 ],
-"id": "gazpacho-mangue-concombre-et-citron-vert"
+"id": "gazpacho-mangue-concombre-et-citron-vert",
+"g": [
+"Méditerranée & Orient",
+"Exotique"
+]
 },
 {
 "t": "Velouté de courgettes froid",
@@ -161,7 +180,10 @@
 "*Astuce : avec un œuf poché pour un repas complet.*",
 "*D'après @dietbyelooo (Instagram) : étapes et quantités maison, la légende ne donne que les ingrédients.*"
 ],
-"id": "veloute-de-courgettes-froid"
+"id": "veloute-de-courgettes-froid",
+"g": [
+"Française"
+]
 },
 {
 "t": "Velouté de betterave froid au basilic",
@@ -188,7 +210,10 @@
 "*Astuce : une cuillère de fromage frais ou quelques miettes de feta sur le dessus.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "veloute-de-betterave-froid-au-basilic"
+"id": "veloute-de-betterave-froid-au-basilic",
+"g": [
+"Française"
+]
 },
 {
 "t": "Soupe fraîche de betterave, fraises et basilic",
@@ -215,7 +240,10 @@
 "*Astuce : se prépare la veille. À l'apéritif, la même quantité remplit 4 à 6 petites verrines. Avec un mixeur plongeant, couper d'abord tous les ingrédients en petits morceaux.*",
 "*D'après « Soupe fraîche de betteraves, fraises et basilic » de Claire au matcha (blog), elle-même inspirée du blog Puce Bleue.*"
 ],
-"id": "soupe-fraiche-de-betterave-fraises-et-basilic"
+"id": "soupe-fraiche-de-betterave-fraises-et-basilic",
+"g": [
+"Française"
+]
 },
 {
 "t": "Velouté de petits pois à la menthe",
@@ -242,7 +270,10 @@
 "*Astuce : se mange chaud, ou froid après 2 h au frigo.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "veloute-de-petits-pois-a-la-menthe"
+"id": "veloute-de-petits-pois-a-la-menthe",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade de chèvre et noix",
@@ -266,7 +297,10 @@
 "*Astuce : version chaude : poser les rondelles de chèvre sur des toasts et passer 5 min sous le gril du four.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-de-chevre-et-noix"
+"id": "salade-de-chevre-et-noix",
+"g": [
+"Française"
+]
 },
 {
 "t": "Carottes râpées au citron",
@@ -291,7 +325,10 @@
 "*Astuce : ajouter des raisins secs ou des graines de tournesol grillées.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "carottes-rapees-au-citron"
+"id": "carottes-rapees-au-citron",
+"g": [
+"Française"
+]
 },
 {
 "t": "Concombres à la crème",
@@ -315,7 +352,10 @@
 "*Astuce : version au basilic : 5 feuilles ciselées à la place de la ciboulette.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "concombres-a-la-creme"
+"id": "concombres-a-la-creme",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade d'endives, noix, emmental et betterave",
@@ -338,7 +378,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-d-endives-noix-emmental-et-betterave"
+"id": "salade-d-endives-noix-emmental-et-betterave",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade d'endives, noix, emmental et pomme",
@@ -362,7 +405,10 @@
 "*Astuce : avec une vinaigrette au miel et à l'huile de noix.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-d-endives-noix-emmental-et-pomme"
+"id": "salade-d-endives-noix-emmental-et-pomme",
+"g": [
+"Française"
+]
 },
 {
 "t": "Carpaccio de courgettes",
@@ -387,7 +433,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "carpaccio-de-courgettes"
+"id": "carpaccio-de-courgettes",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Salade melon-feta à la menthe",
@@ -412,7 +461,10 @@
 "*Astuce : avec quelques tranches de jambon cru pour une entrée plus copieuse.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-melon-feta-a-la-menthe"
+"id": "salade-melon-feta-a-la-menthe",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Salade de betteraves, pommes et noix",
@@ -435,7 +487,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-de-betteraves-pommes-et-noix"
+"id": "salade-de-betteraves-pommes-et-noix",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade de chou rouge",
@@ -461,7 +516,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-de-chou-rouge"
+"id": "salade-de-chou-rouge",
+"g": [
+"Française"
+]
 },
 {
 "t": "Avocat aux crevettes, vinaigrette",
@@ -483,7 +541,10 @@
 "n": [
 "*Astuce : crevettes surgelées : les décongeler la veille au frigo.*"
 ],
-"id": "avocat-aux-crevettes-vinaigrette"
+"id": "avocat-aux-crevettes-vinaigrette",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tartare de tomates façon cheesecake, truite fumée et chèvre",
@@ -520,7 +581,10 @@
 "*Astuce : sans cuisson : à préparer le matin pour le soir.*",
 "*Idée de @mandine.cuisine (Instagram) : sa recette n'est pas publiée, proportions maison.*"
 ],
-"id": "tartare-de-tomates-facon-cheesecake-truite-fumee-et-chevre"
+"id": "tartare-de-tomates-facon-cheesecake-truite-fumee-et-chevre",
+"g": [
+"Française"
+]
 },
 {
 "t": "Œuf mayonnaise",
@@ -549,7 +613,10 @@
 "*Astuce : pressé : 3 c.s. de mayonnaise en pot avec ½ c.c. de moutarde.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "oeuf-mayonnaise"
+"id": "oeuf-mayonnaise",
+"g": [
+"Française"
+]
 },
 {
 "t": "Sorbet feta, tomates et basilic",
@@ -579,7 +646,10 @@
 "*Astuce : avec quelques olives noires et des croûtons de pain grillé.*",
 "*Proportions maison : association tomate-feta, sorbet salé servi en entrée.*"
 ],
-"id": "sorbet-feta-tomates-et-basilic"
+"id": "sorbet-feta-tomates-et-basilic",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Courgettes rôties, garniture feta, herbes et amandes",
@@ -610,7 +680,10 @@
 "*Astuce : version aubergines : les éplucher une bande sur deux, les couper en tranches de 3 à 4 cm et cuire 45 min à 220 °C. La garniture sans les amandes se prépare la veille.*",
 "*D'après « Courgettes ou aubergines farcies » de Claire au matcha (blog) : proportions pour 2.*"
 ],
-"id": "courgettes-roties-garniture-feta-herbes-et-amandes"
+"id": "courgettes-roties-garniture-feta-herbes-et-amandes",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Aubergines confites au vinaigre balsamique, burrata et pistaches",
@@ -644,7 +717,11 @@
 "*Astuce : la burrata peut être remplacée par de la mozzarella di bufala, du chèvre frais ou de la feta, et les pistaches par des pignons. En plus grande quantité, c'est aussi un accompagnement de grillades.*",
 "*D'après « Aubergines confites au vinaigre » de Claire au matcha (blog) : proportions pour 2 en entrée.*"
 ],
-"id": "aubergines-confites-au-vinaigre-balsamique-burrata-et-pistac"
+"id": "aubergines-confites-au-vinaigre-balsamique-burrata-et-pistac",
+"g": [
+"Italienne",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Rougail boucané",
@@ -673,7 +750,10 @@
 "n": [
 "*Astuce : servir avec du riz blanc et des grains. Ne pas saler, le boucané l'est assez.*"
 ],
-"id": "rougail-boucane"
+"id": "rougail-boucane",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Cari poulet aux pommes de terre",
@@ -702,7 +782,10 @@
 "n": [
 "*Astuce : variante massalé : remplacer le curcuma par 2 c.s. de massalé. Décongeler les pilons la veille au frigo.*"
 ],
-"id": "cari-poulet-aux-pommes-de-terre"
+"id": "cari-poulet-aux-pommes-de-terre",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Chili créole",
@@ -729,7 +812,10 @@
 "n": [
 "*Astuce : servir avec du riz.*"
 ],
-"id": "chili-creole"
+"id": "chili-creole",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Poulet curry-coco",
@@ -756,7 +842,11 @@
 "n": [
 "*Astuce : les 3 recettes suivantes sont des variantes de celle-ci.*"
 ],
-"id": "poulet-curry-coco"
+"id": "poulet-curry-coco",
+"g": [
+"Asiatique & curry",
+"Exotique"
+]
 },
 {
 "t": "Poulet curry-coco, banane et noix de cajou",
@@ -774,7 +864,11 @@
 "5 min avant la fin, ajouter les bananes en rondelles épaisses.",
 "Servir avec le riz, parsemé de noix de cajou."
 ],
-"id": "poulet-curry-coco-banane-et-noix-de-cajou"
+"id": "poulet-curry-coco-banane-et-noix-de-cajou",
+"g": [
+"Asiatique & curry",
+"Exotique"
+]
 },
 {
 "t": "Poulet curry-coco et ananas",
@@ -791,7 +885,11 @@
 "5 min avant la fin, ajouter l'ananas.",
 "Servir avec le riz."
 ],
-"id": "poulet-curry-coco-et-ananas"
+"id": "poulet-curry-coco-et-ananas",
+"g": [
+"Asiatique & curry",
+"Exotique"
+]
 },
 {
 "t": "Poulet curry-coco et poire",
@@ -807,7 +905,11 @@
 "10 min avant la fin, ajouter les poires épluchées en gros dés.",
 "Servir avec le riz."
 ],
-"id": "poulet-curry-coco-et-poire"
+"id": "poulet-curry-coco-et-poire",
+"g": [
+"Asiatique & curry",
+"Exotique"
+]
 },
 {
 "t": "Poulet basquaise",
@@ -838,7 +940,11 @@
 "*Astuce : version sans viande, les pois chiches basquaise du carnet.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "poulet-basquaise"
+"id": "poulet-basquaise",
+"g": [
+"Française",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Poulet mijoté au citron et poivre de Sichuan",
@@ -868,7 +974,10 @@
 "*Astuce : le poivre de Sichuan est plus parfumé que piquant, le concasser juste avant de l'utiliser.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "poulet-mijote-au-citron-et-poivre-de-sichuan"
+"id": "poulet-mijote-au-citron-et-poivre-de-sichuan",
+"g": [
+"Asiatique & curry"
+]
 },
 {
 "t": "Effiloché de poulet au citron (servi froid)",
@@ -896,7 +1005,10 @@
 "*Astuce : avec des pommes de terre grenaille ou une salade de pâtes.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "effiloche-de-poulet-au-citron-servi-froid"
+"id": "effiloche-de-poulet-au-citron-servi-froid",
+"g": [
+"Asiatique & curry"
+]
 },
 {
 "t": "Filet mignon à la moutarde et pommes grenaille",
@@ -926,7 +1038,10 @@
 "n": [
 "*Astuce : la viande est parfaite quand le cœur reste légèrement rosé.*"
 ],
-"id": "filet-mignon-a-la-moutarde-et-pommes-grenaille"
+"id": "filet-mignon-a-la-moutarde-et-pommes-grenaille",
+"g": [
+"Française"
+]
 },
 {
 "t": "Paupiettes de veau à la tomate et riz",
@@ -956,7 +1071,10 @@
 "n": [
 "*Astuce : retirer la ficelle des paupiettes avant de servir.*"
 ],
-"id": "paupiettes-de-veau-a-la-tomate-et-riz"
+"id": "paupiettes-de-veau-a-la-tomate-et-riz",
+"g": [
+"Française"
+]
 },
 {
 "t": "Steak, pommes sautées et haricots verts",
@@ -978,7 +1096,10 @@
 "Cuire les haricots verts selon le paquet, puis les poêler 2 min avec les pommes de terre.",
 "Cuire les steaks 3 à 4 min par face (5 min s'ils sont surgelés)."
 ],
-"id": "steak-pommes-sautees-et-haricots-verts"
+"id": "steak-pommes-sautees-et-haricots-verts",
+"g": [
+"Française"
+]
 },
 {
 "t": "Rôti de porc miel-moutarde",
@@ -1006,7 +1127,10 @@
 "*Astuce : froid le lendemain, en tranches fines avec une salade.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "roti-de-porc-miel-moutarde"
+"id": "roti-de-porc-miel-moutarde",
+"g": [
+"Française"
+]
 },
 {
 "t": "Porc au caramel",
@@ -1037,7 +1161,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "porc-au-caramel"
+"id": "porc-au-caramel",
+"g": [
+"Asiatique & curry"
+]
 },
 {
 "t": "Filet mignon en croûte feuilletée à la moutarde",
@@ -1065,7 +1192,10 @@
 "*Astuce : sauce, chauffer 20 cl de crème avec 1 c.s. de moutarde. Avec des pommes vapeur ou une ratatouille.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "filet-mignon-en-croute-feuilletee-a-la-moutarde"
+"id": "filet-mignon-en-croute-feuilletee-a-la-moutarde",
+"g": [
+"Française"
+]
 },
 {
 "t": "Magret de canard au miel et balsamique, pommes de terre sarladaises",
@@ -1095,7 +1225,10 @@
 "*Astuce : pour une cuisson à point, prolonger de 2 min côté chair. Les pommes de terre peuvent dorer dans la graisse rendue par les magrets.*",
 "*Recette classique, proportions maison.*"
 ],
-"id": "magret-de-canard-au-miel-et-balsamique-pommes-de-terre-sarla"
+"id": "magret-de-canard-au-miel-et-balsamique-pommes-de-terre-sarla",
+"g": [
+"Française"
+]
 },
 {
 "t": "Magret de canard à l'orange, purée de patates douces",
@@ -1129,7 +1262,10 @@
 "*Astuce : quelques suprêmes d'orange réchauffés 1 min dans la sauce font une jolie garniture.*",
 "*Recette classique, proportions maison.*"
 ],
-"id": "magret-de-canard-a-l-orange-puree-de-patates-douces"
+"id": "magret-de-canard-a-l-orange-puree-de-patates-douces",
+"g": [
+"Française"
+]
 },
 {
 "t": "Magret de canard au poivre vert, pommes grenaille rôties au thym",
@@ -1162,7 +1298,10 @@
 "*Astuce : les grenailles peuvent rôtir dans 2 c.s. de graisse de canard à la place de l'huile.*",
 "*Recette classique, proportions maison.*"
 ],
-"id": "magret-de-canard-au-poivre-vert-pommes-grenaille-roties-au-t"
+"id": "magret-de-canard-au-poivre-vert-pommes-grenaille-roties-au-t",
+"g": [
+"Française"
+]
 },
 {
 "t": "Colin au lait de coco et curcuma",
@@ -1190,7 +1329,11 @@
 "n": [
 "*Astuce : avec du riz blanc. Le colin se cuit encore surgelé : compter 3 à 4 min de plus.*"
 ],
-"id": "colin-au-lait-de-coco-et-curcuma"
+"id": "colin-au-lait-de-coco-et-curcuma",
+"g": [
+"Asiatique & curry",
+"Exotique"
+]
 },
 {
 "t": "Colin crème-moutarde et haricots verts",
@@ -1212,7 +1355,10 @@
 "Dans la même poêle, verser la crème, la moutarde et le thym, laisser réduire 3 min.",
 "Napper le colin de sauce. Servir avec les haricots verts et du riz."
 ],
-"id": "colin-creme-moutarde-et-haricots-verts"
+"id": "colin-creme-moutarde-et-haricots-verts",
+"g": [
+"Française"
+]
 },
 {
 "t": "Colin en papillote, citron et petits légumes",
@@ -1240,7 +1386,10 @@
 "n": [
 "*Astuce : colin surgelé : compter 5 min de cuisson en plus.*"
 ],
-"id": "colin-en-papillote-citron-et-petits-legumes"
+"id": "colin-en-papillote-citron-et-petits-legumes",
+"g": [
+"Française"
+]
 },
 {
 "t": "Saumon laqué au miel, fondue de poireaux et riz",
@@ -1266,7 +1415,10 @@
 "Poêler les pavés 4 min côté peau dans l'huile, les retourner, verser le mélange miel-soja et cuire 3 min en arrosant jusqu'à ce qu'ils soient laqués.",
 "Servir le saumon sur la fondue de poireaux, avec le riz."
 ],
-"id": "saumon-laque-au-miel-fondue-de-poireaux-et-riz"
+"id": "saumon-laque-au-miel-fondue-de-poireaux-et-riz",
+"g": [
+"Asiatique & curry"
+]
 },
 {
 "t": "Blinis au saumon fumé, crème citronnée et salade",
@@ -1292,7 +1444,10 @@
 "n": [
 "*Astuce : blinis maison : 250 g de farine, 2 œufs, 25 cl de lait, ½ sachet de levure, sel. Cuire de petites louches 1 min par face.*"
 ],
-"id": "blinis-au-saumon-fume-creme-citronnee-et-salade"
+"id": "blinis-au-saumon-fume-creme-citronnee-et-salade",
+"g": [
+"Française"
+]
 },
 {
 "t": "Spaghetti bolognaise",
@@ -1319,7 +1474,10 @@
 "Ajouter la purée, le concentré, le thym, le sucre, ½ verre d'eau, sel et poivre. Mijoter 20 min.",
 "Cuire les spaghetti selon le paquet. Servir avec l'emmental."
 ],
-"id": "spaghetti-bolognaise"
+"id": "spaghetti-bolognaise",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Torsades lardons-crème",
@@ -1341,7 +1499,10 @@
 "Hors du feu, mélanger la crème, les jaunes d'œufs, l'emmental et le poivre.",
 "Égoutter les pâtes en gardant 1 verre d'eau de cuisson. Tout mélanger et détendre avec un peu d'eau."
 ],
-"id": "torsades-lardons-creme"
+"id": "torsades-lardons-creme",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Couscous poulet-légumes",
@@ -1368,7 +1529,10 @@
 "Semoule : verser 300 ml d'eau bouillante salée sur le couscous, couvrir 5 min, ajouter le beurre, égrainer.",
 "Servir la semoule arrosée de bouillon."
 ],
-"id": "couscous-poulet-legumes"
+"id": "couscous-poulet-legumes",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Riz cantonais maison",
@@ -1393,7 +1557,10 @@
 "n": [
 "*Astuce : le riz doit être froid et de la veille, sinon il colle.*"
 ],
-"id": "riz-cantonais-maison"
+"id": "riz-cantonais-maison",
+"g": [
+"Asiatique & curry"
+]
 },
 {
 "t": "Gratin de ravioles aux poireaux et lardons",
@@ -1419,7 +1586,10 @@
 "n": [
 "*Astuce : pour détacher facilement les ravioles, passer les plaques 20 min au congélateur.*"
 ],
-"id": "gratin-de-ravioles-aux-poireaux-et-lardons"
+"id": "gratin-de-ravioles-aux-poireaux-et-lardons",
+"g": [
+"Française"
+]
 },
 {
 "t": "Lasagnes à la bolognaise",
@@ -1447,7 +1617,10 @@
 "Préchauffer le four à 180 °C. Dans un plat, alterner béchamel, feuilles et bolognaise sur 3 ou 4 couches. Finir par la béchamel et le fromage.",
 "Cuire 35 à 40 min. Laisser reposer 10 min avant de couper."
 ],
-"id": "lasagnes-a-la-bolognaise"
+"id": "lasagnes-a-la-bolognaise",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Lasagnes saumon-épinards",
@@ -1472,7 +1645,10 @@
 "Préchauffer le four à 180 °C. Alterner béchamel, feuilles, épinards et saumon (frais en dés, fumé en lanières) sur 3 couches. Finir par la béchamel et le fromage.",
 "Cuire 35 à 40 min."
 ],
-"id": "lasagnes-saumon-epinards"
+"id": "lasagnes-saumon-epinards",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Lasagnes saumon-poireaux",
@@ -1496,7 +1672,10 @@
 "Préchauffer le four à 180 °C. Alterner béchamel, feuilles, poireaux et saumon sur 3 couches. Finir par la béchamel et le fromage.",
 "Cuire 35 à 40 min."
 ],
-"id": "lasagnes-saumon-poireaux"
+"id": "lasagnes-saumon-poireaux",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Lasagnes aux légumes du soleil et mozzarella",
@@ -1523,7 +1702,11 @@
 "Préchauffer le four à 180 °C. Alterner sauce aux légumes, feuilles et tranches de mozzarella sur 3 couches.",
 "Parsemer de parmesan et cuire 35 à 40 min."
 ],
-"id": "lasagnes-aux-legumes-du-soleil-et-mozzarella"
+"id": "lasagnes-aux-legumes-du-soleil-et-mozzarella",
+"g": [
+"Italienne",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Risotto aux courgettes rôties, pistaches et burrata",
@@ -1555,7 +1738,10 @@
 "*Astuce : dans la vidéo ce sont des pistaches, mais des amandes marchent aussi.*",
 "*D'après @lapetitechefmumu (Instagram) : quantités doublées pour 4.*"
 ],
-"id": "risotto-aux-courgettes-roties-pistaches-et-burrata"
+"id": "risotto-aux-courgettes-roties-pistaches-et-burrata",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Risotto aux poireaux",
@@ -1583,7 +1769,10 @@
 "*Astuce : avec des lardons grillés ou des lanières de saumon fumé pour un plat plus complet.*",
 "*Inspiré du « Risotto aux poireaux » de Marmiton : proportions classiques.*"
 ],
-"id": "risotto-aux-poireaux"
+"id": "risotto-aux-poireaux",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Risotto aux asperges vertes",
@@ -1614,7 +1803,10 @@
 "*Astuce : quelques petits pois ajoutés avec les rondelles pour une version printanière.*",
 "*Inspiré du « Risotto aux asperges fraîches » de Marmiton : proportions classiques.*"
 ],
-"id": "risotto-aux-asperges-vertes"
+"id": "risotto-aux-asperges-vertes",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Risotto au poulet et chorizo",
@@ -1647,7 +1839,10 @@
 "*Astuce : le chorizo sale déjà le plat, goûter avant de rajouter du sel.*",
 "*Inspiré du « Risotto au poulet et chorizo » de Marmiton : proportions classiques.*"
 ],
-"id": "risotto-au-poulet-et-chorizo"
+"id": "risotto-au-poulet-et-chorizo",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Risotto aux champignons",
@@ -1677,7 +1872,10 @@
 "*Astuce : plus de goût avec 20 g de cèpes séchés réhydratés (et leur eau filtrée ajoutée au bouillon), ou des dés de courgette poêlés avec les champignons.*",
 "*Inspiré du « Risotto aux champignons : la vraie recette » de Marmiton : proportions classiques.*"
 ],
-"id": "risotto-aux-champignons"
+"id": "risotto-aux-champignons",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Gnocchis à la crème de courgettes, tomates cerises et burrata",
@@ -1707,7 +1905,10 @@
 "*Astuce : pour des gnocchis croustillants, les faire dorer 5 min à la poêle après cuisson.*",
 "*D'après @poutivacook (Instagram).*"
 ],
-"id": "gnocchis-a-la-creme-de-courgettes-tomates-cerises-et-burrata"
+"id": "gnocchis-a-la-creme-de-courgettes-tomates-cerises-et-burrata",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Parmentier de poulet confit",
@@ -1736,7 +1937,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "parmentier-de-poulet-confit"
+"id": "parmentier-de-poulet-confit",
+"g": [
+"Française"
+]
 },
 {
 "t": "Parmentier de légumes",
@@ -1769,7 +1973,10 @@
 "*Astuce : on peut ajouter 100 g de lentilles corail cuites aux légumes.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "parmentier-de-legumes"
+"id": "parmentier-de-legumes",
+"g": [
+"Française"
+]
 },
 {
 "t": "Quiche lorraine",
@@ -1796,7 +2003,10 @@
 "n": [
 "*Astuce : chaude ou froide, avec une salade du marché.*"
 ],
-"id": "quiche-lorraine"
+"id": "quiche-lorraine",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte fine à la tomate et à la moutarde",
@@ -1821,7 +2031,10 @@
 "n": [
 "*Astuce : épépiner les tomates ou les poser 10 min sur du papier absorbant : la pâte reste croustillante.*"
 ],
-"id": "tarte-fine-a-la-tomate-et-a-la-moutarde"
+"id": "tarte-fine-a-la-tomate-et-a-la-moutarde",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte aux aubergines, tomates et chèvre",
@@ -1847,7 +2060,10 @@
 "Battre les œufs avec la crème, le thym, sel et poivre, puis verser sur les légumes.",
 "Cuire 35 à 40 min."
 ],
-"id": "tarte-aux-aubergines-tomates-et-chevre"
+"id": "tarte-aux-aubergines-tomates-et-chevre",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Tarte aux poivrons et feta",
@@ -1872,7 +2088,10 @@
 "Battre les œufs avec la crème et le paprika, saler peu, poivrer, puis verser.",
 "Cuire 35 min."
 ],
-"id": "tarte-aux-poivrons-et-feta"
+"id": "tarte-aux-poivrons-et-feta",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Tarte aux poireaux (flamiche)",
@@ -1898,7 +2117,10 @@
 "n": [
 "*Astuce : version plus riche : ajouter 100 g de lardons dorés ou de saumon fumé.*"
 ],
-"id": "tarte-aux-poireaux-flamiche"
+"id": "tarte-aux-poireaux-flamiche",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte tatin de tomates et mozzarella",
@@ -1923,7 +2145,10 @@
 "Ajouter la mozzarella en dés, recouvrir de pâte en rentrant les bords, piquer.",
 "Cuire 20 à 25 min. Attendre 5 min, retourner sur un plat et parsemer de basilic."
 ],
-"id": "tarte-tatin-de-tomates-et-mozzarella"
+"id": "tarte-tatin-de-tomates-et-mozzarella",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Tarte tatin d'oignons rouges au chèvre et miel",
@@ -1947,7 +2172,10 @@
 "Recouvrir de pâte, rentrer les bords et piquer.",
 "Cuire 25 min, puis retourner sur un plat."
 ],
-"id": "tarte-tatin-d-oignons-rouges-au-chevre-et-miel"
+"id": "tarte-tatin-d-oignons-rouges-au-chevre-et-miel",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte tatin de poireaux, lardons et comté",
@@ -1970,7 +2198,10 @@
 "Recouvrir de pâte et piquer.",
 "Cuire 25 à 30 min, puis retourner sur un plat."
 ],
-"id": "tarte-tatin-de-poireaux-lardons-et-comte"
+"id": "tarte-tatin-de-poireaux-lardons-et-comte",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tatin d'aubergines caramélisées, feta et burrata",
@@ -2001,7 +2232,11 @@
 "*Astuce : quelques pistaches concassées par-dessus pour le croquant.*",
 "*D'après @simply.morane (Instagram).*"
 ],
-"id": "tatin-d-aubergines-caramelisees-feta-et-burrata"
+"id": "tatin-d-aubergines-caramelisees-feta-et-burrata",
+"g": [
+"Italienne",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Quiche courgettes, feta et lardons",
@@ -2030,7 +2265,11 @@
 "*Astuce : version sans viande, supprimer les lardons et mettre 150 g de feta.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "quiche-courgettes-feta-et-lardons"
+"id": "quiche-courgettes-feta-et-lardons",
+"g": [
+"Française",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Cake lardons, courgettes et chèvre",
@@ -2060,7 +2299,10 @@
 "*Astuce : tiède ou froid, avec une salade verte.*",
 "*D'après la recette Marmiton « Cake à la courgette, lardons et chèvre ».*"
 ],
-"id": "cake-lardons-courgettes-et-chevre"
+"id": "cake-lardons-courgettes-et-chevre",
+"g": [
+"Française"
+]
 },
 {
 "t": "Cake chorizo, poivron et comté",
@@ -2086,7 +2328,10 @@
 "Ajouter les légumes, le chorizo, le comté et le paprika. Poivrer.",
 "Verser dans un moule à cake beurré et cuire 45 min."
 ],
-"id": "cake-chorizo-poivron-et-comte"
+"id": "cake-chorizo-poivron-et-comte",
+"g": [
+"Française"
+]
 },
 {
 "t": "Cake lardons, poireaux et emmental",
@@ -2112,7 +2357,10 @@
 "Ajouter les poireaux, les lardons, l'emmental et la muscade. Poivrer.",
 "Verser dans un moule à cake beurré et cuire 45 min."
 ],
-"id": "cake-lardons-poireaux-et-emmental"
+"id": "cake-lardons-poireaux-et-emmental",
+"g": [
+"Française"
+]
 },
 {
 "t": "Cake chorizo, courgette, tomates séchées et feta",
@@ -2138,7 +2386,11 @@
 "Ajouter la courgette, le chorizo, les tomates séchées, la feta émiettée et le thym. Poivrer.",
 "Verser dans un moule à cake beurré et cuire 45 min."
 ],
-"id": "cake-chorizo-courgette-tomates-sechees-et-feta"
+"id": "cake-chorizo-courgette-tomates-sechees-et-feta",
+"g": [
+"Italienne",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Crumble de courgettes au chèvre",
@@ -2165,7 +2417,10 @@
 "Pâte à crumble : sabler du bout des doigts la farine, le beurre froid en dés et le parmesan. Parsemer.",
 "Cuire 25 à 30 min, jusqu'à ce que ce soit doré."
 ],
-"id": "crumble-de-courgettes-au-chevre"
+"id": "crumble-de-courgettes-au-chevre",
+"g": [
+"Française"
+]
 },
 {
 "t": "Crumble de tomates, mozzarella et basilic",
@@ -2190,7 +2445,10 @@
 "Pâte à crumble : sabler la farine, le beurre froid en dés et le parmesan. Parsemer.",
 "Cuire 30 min."
 ],
-"id": "crumble-de-tomates-mozzarella-et-basilic"
+"id": "crumble-de-tomates-mozzarella-et-basilic",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Crumble de poireaux et lardons",
@@ -2216,7 +2474,10 @@
 "Pâte à crumble : sabler la farine, le beurre froid en dés, le comté et les noisettes. Parsemer.",
 "Cuire 25 à 30 min."
 ],
-"id": "crumble-de-poireaux-et-lardons"
+"id": "crumble-de-poireaux-et-lardons",
+"g": [
+"Française"
+]
 },
 {
 "t": "Crumble de poivrons, feta et noix",
@@ -2249,7 +2510,10 @@
 "*Astuce : avec une salade verte pour un repas complet.*",
 "*D'après @ohsweetjoyy (Instagram).*"
 ],
-"id": "crumble-de-poivrons-feta-et-noix"
+"id": "crumble-de-poivrons-feta-et-noix",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Crumble de courgettes et tomates cerises, parmesan et feta",
@@ -2278,7 +2542,10 @@
 "*Astuce : on peut ajouter des champignons de Paris émincés avec les légumes.*",
 "*D'après @aux_fourneaux (Instagram).*"
 ],
-"id": "crumble-de-courgettes-et-tomates-cerises-parmesan-et-feta"
+"id": "crumble-de-courgettes-et-tomates-cerises-parmesan-et-feta",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Salade de lentilles, lardons et feta",
@@ -2308,7 +2575,10 @@
 "n": [
 "*Astuce : peu de sel, les lardons et la feta le sont déjà.*"
 ],
-"id": "salade-de-lentilles-lardons-et-feta"
+"id": "salade-de-lentilles-lardons-et-feta",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade de pâtes jambon de pays, melon et mozza",
@@ -2330,7 +2600,10 @@
 "Mélanger les pâtes avec le melon, les tomates, la mozzarella et le jambon.",
 "Au moment de manger, ajouter l'avocat en dés et la vinaigrette."
 ],
-"id": "salade-de-pates-jambon-de-pays-melon-et-mozza"
+"id": "salade-de-pates-jambon-de-pays-melon-et-mozza",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Salade de lentilles, mangue et saumon fumé",
@@ -2355,7 +2628,10 @@
 "n": [
 "*Astuce : quelques brins d'aneth ou de ciboulette ciselés sur le saumon.*"
 ],
-"id": "salade-de-lentilles-mangue-et-saumon-fume"
+"id": "salade-de-lentilles-mangue-et-saumon-fume",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Salade César",
@@ -2387,7 +2663,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-cesar"
+"id": "salade-cesar",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Salade de pommes de terre",
@@ -2415,7 +2694,10 @@
 "*Astuce : avec des tomates cerises, des dés de jambon ou des lanières de saumon fumé.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "salade-de-pommes-de-terre"
+"id": "salade-de-pommes-de-terre",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade thaï aux gambas, mangue et avocat",
@@ -2460,7 +2742,11 @@
 "*Astuce : préparer l'avocat écrasé et couper l'avocat au dernier moment pour qu'il ne noircisse pas. Les gambas peuvent être remplacées par du poisson blanc, du saumon ou du tofu.*",
 "*D'après « Salade thaï aux gambas, mangue et avocat : la version ultime » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-thai-aux-gambas-mangue-et-avocat"
+"id": "salade-thai-aux-gambas-mangue-et-avocat",
+"g": [
+"Asiatique & curry",
+"Exotique"
+]
 },
 {
 "t": "Salade de crevettes et d'ananas dans sa coque (yam sapparod)",
@@ -2504,7 +2790,11 @@
 "*Astuce : les noix de cajou remplacent très bien les cacahuètes.*",
 "*D'après « Salade de crevettes et d'ananas dans sa coque » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-de-crevettes-et-d-ananas-dans-sa-coque-yam-sapparod"
+"id": "salade-de-crevettes-et-d-ananas-dans-sa-coque-yam-sapparod",
+"g": [
+"Asiatique & curry",
+"Exotique"
+]
 },
 {
 "t": "Salade d'Edwige : quinoa, crevettes et grenade",
@@ -2545,7 +2835,10 @@
 "*Astuce : à l'avance, ajouter l'avocat, les fruits secs et la sauce au dernier moment. Version poulet : 2 escalopes de poulet en dés, cuites au four, à la place des crevettes.*",
 "*D'après « La salade d'Edwige : quinoa gourmand, crevettes et grenade » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-d-edwige-quinoa-crevettes-et-grenade"
+"id": "salade-d-edwige-quinoa-crevettes-et-grenade",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Salade saumon, avocat et melon, sauce à l'œuf",
@@ -2580,7 +2873,10 @@
 "*Astuce : la sauce contient de l'œuf cru et ne se garde pas : préparer vinaigre, huile et moutarde à l'avance, puis ajouter les œufs et mixer juste avant de servir.*",
 "*D'après « Ma salade préférée : saumon, avocat, melon et sauce à l'œuf » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-saumon-avocat-et-melon-sauce-a-l-oeuf"
+"id": "salade-saumon-avocat-et-melon-sauce-a-l-oeuf",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade pastèque et feta",
@@ -2615,7 +2911,10 @@
 "*Astuce : tout doit être bien froid, et la pastèque goûteuse et pas farineuse. La version citron est la préférée de l'autrice.*",
 "*D'après « Salade pastèque et feta » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-pasteque-et-feta"
+"id": "salade-pasteque-et-feta",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Salade tomates, mozzarella et nectarines rôties",
@@ -2644,7 +2943,10 @@
 "*Astuce : les fruits rôtis se préparent la veille. Fraises, figues ou abricots vont aussi très bien avec tomate et mozzarella.*",
 "*D'après « Salade tomates, mozzarella et pêches ou nectarines rôties » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-tomates-mozzarella-et-nectarines-roties"
+"id": "salade-tomates-mozzarella-et-nectarines-roties",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Salade de tomates, pêches rôties, ricotta et pesto",
@@ -2682,7 +2984,10 @@
 "*Astuce : la ricotta peut être remplacée par de la mozzarella di bufala ou une burrata. Tomates confites du commerce pour gagner du temps.*",
 "*D'après « Salade de tomates, pêches ou prunes rôties, ricotta et pesto maison » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-de-tomates-peches-roties-ricotta-et-pesto"
+"id": "salade-de-tomates-peches-roties-ricotta-et-pesto",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Salade de légumes grillés et chèvre frais",
@@ -2720,7 +3025,10 @@
 "*Astuce : préparée à l'avance, ne l'assaisonner qu'au moment de servir. Tomates confites du commerce pour gagner du temps.*",
 "*D'après « Salade aux légumes grillés et au chèvre frais » de Claire au matcha (blog) : proportions pour 4.*"
 ],
-"id": "salade-de-legumes-grilles-et-chevre-frais"
+"id": "salade-de-legumes-grilles-et-chevre-frais",
+"g": [
+"Française"
+]
 },
 {
 "t": "Salade aux deux tomates et sorbet concombre-basilic",
@@ -2757,7 +3065,10 @@
 "*Astuce : la préparation du sorbet se garde au frigo : la turbiner au dernier moment. La menthe remplace très bien le basilic.*",
 "*D'après « Sorbet concombre/basilic et salade aux deux tomates » de Claire au matcha (blog), inspiré du blog Piment Oiseau : salade doublée pour 4.*"
 ],
-"id": "salade-aux-deux-tomates-et-sorbet-concombre-basilic"
+"id": "salade-aux-deux-tomates-et-sorbet-concombre-basilic",
+"g": [
+"Française"
+]
 },
 {
 "t": "Omelette paysanne et salade verte",
@@ -2785,7 +3096,10 @@
 "n": [
 "*Astuce : variantes avec fromage râpé, champignons, jambon ou fines herbes.*"
 ],
-"id": "omelette-paysanne-et-salade-verte"
+"id": "omelette-paysanne-et-salade-verte",
+"g": [
+"Française"
+]
 },
 {
 "t": "Pois chiches basquaise",
@@ -2812,7 +3126,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "pois-chiches-basquaise"
+"id": "pois-chiches-basquaise",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Pois chiches et légumes rôtis au miel et à la moutarde",
@@ -2840,7 +3157,10 @@
 "*Astuce : avec une sauce yaourt-citron et des tagliatelles fraîches ou du riz.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "pois-chiches-et-legumes-rotis-au-miel-et-a-la-moutarde"
+"id": "pois-chiches-et-legumes-rotis-au-miel-et-a-la-moutarde",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Fèves au citron et tomates",
@@ -2868,7 +3188,10 @@
 "*Astuce : avec de la semoule aux courgettes et aux tomates.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "feves-au-citron-et-tomates"
+"id": "feves-au-citron-et-tomates",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Galettes de courgettes",
@@ -2893,7 +3216,10 @@
 "*Astuce : avec une sauce au yaourt, citron et ail.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "galettes-de-courgettes"
+"id": "galettes-de-courgettes",
+"g": [
+"Française"
+]
 },
 {
 "t": "Pancakes aux épinards",
@@ -2920,7 +3246,10 @@
 "*Astuce : avec un œuf poché, du saumon fumé ou une salade.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "pancakes-aux-epinards"
+"id": "pancakes-aux-epinards",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Pancakes de carottes au cumin",
@@ -2947,7 +3276,10 @@
 "*Astuce : avec une sauce au yaourt grec et au citron.*",
 "*Idée maison.*"
 ],
-"id": "pancakes-de-carottes-au-cumin"
+"id": "pancakes-de-carottes-au-cumin",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Pancakes petits pois, menthe et feta",
@@ -2973,7 +3305,11 @@
 "n": [
 "*Idée maison.*"
 ],
-"id": "pancakes-petits-pois-menthe-et-feta"
+"id": "pancakes-petits-pois-menthe-et-feta",
+"g": [
+"Américaine & tex-mex",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Galettes de patate douce",
@@ -2998,7 +3334,10 @@
 "*Astuce : avec un œuf au plat et une salade verte.*",
 "*Idée maison.*"
 ],
-"id": "galettes-de-patate-douce"
+"id": "galettes-de-patate-douce",
+"g": [
+"Française"
+]
 },
 {
 "t": "Pancakes de maïs à la coriandre",
@@ -3026,7 +3365,10 @@
 "*Astuce : avec de l'avocat écrasé au citron vert ou une salsa de tomates.*",
 "*Idée maison.*"
 ],
-"id": "pancakes-de-mais-a-la-coriandre"
+"id": "pancakes-de-mais-a-la-coriandre",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Croque-monsieur",
@@ -3047,7 +3389,10 @@
 "n": [
 "*Astuce : avec une salade du marché.*"
 ],
-"id": "croque-monsieur"
+"id": "croque-monsieur",
+"g": [
+"Française"
+]
 },
 {
 "t": "Croque saumon fumé, mozzarella et crème citronnée",
@@ -3076,7 +3421,10 @@
 "*Astuce : avec une salade verte et quelques câpres.*",
 "*Idée de @leavgz_cooking (Instagram) : recette maison, la vidéo ne donne pas les quantités.*"
 ],
-"id": "croque-saumon-fume-mozzarella-et-creme-citronnee"
+"id": "croque-saumon-fume-mozzarella-et-creme-citronnee",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Sandwich steak, burrata et pêche",
@@ -3106,7 +3454,11 @@
 "*Astuce : la pêche râpée congelée fond sur la burrata, c'est ce qui rend le sandwich si crémeux.*",
 "*D'après @soya.andro (Instagram).*"
 ],
-"id": "sandwich-steak-burrata-et-peche"
+"id": "sandwich-steak-burrata-et-peche",
+"g": [
+"Italienne",
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Sandwich picanha, oignons caramélisés, chèvre et figues",
@@ -3139,7 +3491,10 @@
 "*Astuce : la picanha s'appelle aussi aiguillette de rumsteck chez le boucher. Une bavette fonctionne aussi.*",
 "*D'après @chefcarlosesteves (Instagram) : quantités maison, la légende ne les donne pas.*"
 ],
-"id": "sandwich-picanha-oignons-caramelises-chevre-et-figues"
+"id": "sandwich-picanha-oignons-caramelises-chevre-et-figues",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Burritos au bœuf",
@@ -3172,7 +3527,10 @@
 "n": [
 "*Astuce : version gratinée, ranger les burritos dans un plat, parsemer de gruyère, 10 min à 200 °C.*"
 ],
-"id": "burritos-au-boeuf"
+"id": "burritos-au-boeuf",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Wrap saumon fumé et St Môret",
@@ -3196,7 +3554,10 @@
 "Garnir de saumon, de rondelles fines de tomate et de concombre, et de salade.",
 "Rouler serré et couper en deux en biais."
 ],
-"id": "wrap-saumon-fume-et-st-moret"
+"id": "wrap-saumon-fume-et-st-moret",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Wrap poulet, poivrons et avocat",
@@ -3224,7 +3585,10 @@
 "Poêler le poulet 6 à 8 min.",
 "Réchauffer les tortillas, garnir de poulet, de légumes, de gruyère, de tomates, d'avocat et de salade. Rouler."
 ],
-"id": "wrap-poulet-poivrons-et-avocat"
+"id": "wrap-poulet-poivrons-et-avocat",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Wrap poulet curry et mangue",
@@ -3249,7 +3613,11 @@
 "Couper la mangue en lamelles.",
 "Tartiner les tortillas de sauce, garnir de poulet, de mangue, de salade et de coriandre. Rouler."
 ],
-"id": "wrap-poulet-curry-et-mangue"
+"id": "wrap-poulet-curry-et-mangue",
+"g": [
+"Asiatique & curry",
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Wrap jambon cru, mozzarella et pesto",
@@ -3273,7 +3641,10 @@
 "n": [
 "*Astuce : passer 2 min à la poêle pour faire fondre la mozzarella.*"
 ],
-"id": "wrap-jambon-cru-mozzarella-et-pesto"
+"id": "wrap-jambon-cru-mozzarella-et-pesto",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Purée de pommes de terre",
@@ -3292,7 +3663,10 @@
 "Ajouter le beurre en morceaux, puis le lait chaud petit à petit.",
 "Saler, poivrer, muscader."
 ],
-"id": "puree-de-pommes-de-terre"
+"id": "puree-de-pommes-de-terre",
+"g": [
+"Française"
+]
 },
 {
 "t": "Purée de patate douce",
@@ -3313,7 +3687,10 @@
 "n": [
 "*Astuce : moitié pommes de terre, moitié patates douces pour une purée moins sucrée.*"
 ],
-"id": "puree-de-patate-douce"
+"id": "puree-de-patate-douce",
+"g": [
+"Française"
+]
 },
 {
 "t": "Gratin dauphinois",
@@ -3335,7 +3712,10 @@
 "Frotter un plat avec l'autre gousse d'ail, le beurrer et y verser le tout.",
 "Cuire 1 h à 1 h 15, jusqu'à ce que le dessus soit doré et les pommes de terre fondantes."
 ],
-"id": "gratin-dauphinois"
+"id": "gratin-dauphinois",
+"g": [
+"Française"
+]
 },
 {
 "t": "Ratatouille",
@@ -3361,7 +3741,11 @@
 "n": [
 "*Astuce : cuire les légumes séparément leur garde leur goût et leur tenue.*"
 ],
-"id": "ratatouille"
+"id": "ratatouille",
+"g": [
+"Française",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Tian provençal",
@@ -3387,7 +3771,11 @@
 "n": [
 "*Astuce : parsemer de parmesan 10 min avant la fin.*"
 ],
-"id": "tian-provencal"
+"id": "tian-provencal",
+"g": [
+"Française",
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Poêlée de légumes du soleil",
@@ -3410,7 +3798,10 @@
 "Ajouter les courgettes, 8 min.",
 "Ajouter les tomates cerises et l'ail haché, 3 min. Assaisonner d'herbes, sel et poivre."
 ],
-"id": "poelee-de-legumes-du-soleil"
+"id": "poelee-de-legumes-du-soleil",
+"g": [
+"Méditerranée & Orient"
+]
 },
 {
 "t": "Haricots verts à l'ail",
@@ -3428,7 +3819,10 @@
 "Égoutter.",
 "Les faire revenir 3 min dans le beurre avec l'ail haché et le persil ciselé. Saler, poivrer."
 ],
-"id": "haricots-verts-a-l-ail"
+"id": "haricots-verts-a-l-ail",
+"g": [
+"Française"
+]
 },
 {
 "t": "Grains (haricots rouges) à la créole",
@@ -3452,7 +3846,10 @@
 "n": [
 "*Astuce : mettre 300 g de grains cuits de côté pour le chili créole.*"
 ],
-"id": "grains-haricots-rouges-a-la-creole"
+"id": "grains-haricots-rouges-a-la-creole",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Gâteau au chocolat fondant",
@@ -3477,7 +3874,10 @@
 "n": [
 "*D'après « Gâteau au chocolat fondant rapide », Marmiton.*"
 ],
-"id": "gateau-au-chocolat-fondant"
+"id": "gateau-au-chocolat-fondant",
+"g": [
+"Française"
+]
 },
 {
 "t": "Gâteau au yaourt",
@@ -3501,7 +3901,10 @@
 "n": [
 "*Astuce : variante banane, ajouter 2 bananes bien mûres écrasées et prendre du sucre roux.*"
 ],
-"id": "gateau-au-yaourt"
+"id": "gateau-au-yaourt",
+"g": [
+"Française"
+]
 },
 {
 "t": "Gâteau à la banane",
@@ -3526,7 +3929,10 @@
 "Incorporer la farine, la levure, la cannelle et le sel (et les noix ou pépites).",
 "Verser dans un moule à cake beurré et cuire 45 à 50 min : la lame doit ressortir sèche."
 ],
-"id": "gateau-a-la-banane"
+"id": "gateau-a-la-banane",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Cannelés bordelais",
@@ -3554,7 +3960,10 @@
 "n": [
 "*Astuce : le dessus doit être bien brun, c'est la croûte caramélisée qui fait le cannelé.*"
 ],
-"id": "canneles-bordelais"
+"id": "canneles-bordelais",
+"g": [
+"Française"
+]
 },
 {
 "t": "Cookies aux pépites de chocolat",
@@ -3580,7 +3989,10 @@
 "Former des boules de la taille d'une noix sur une plaque garnie de papier cuisson, bien espacées.",
 "Cuire 10 à 12 min : les bords sont dorés, le centre encore mou. Laisser durcir sur la plaque."
 ],
-"id": "cookies-aux-pepites-de-chocolat"
+"id": "cookies-aux-pepites-de-chocolat",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Meringues",
@@ -3602,7 +4014,10 @@
 "n": [
 "*Astuce : deux fois plus de sucre que de blancs (en poids). Les jaunes servent pour les cannelés.*"
 ],
-"id": "meringues"
+"id": "meringues",
+"g": [
+"Française"
+]
 },
 {
 "t": "Crêpes",
@@ -3627,7 +4042,10 @@
 "n": [
 "*Astuce : avec de la confiture de fraise ou du sucre roux.*"
 ],
-"id": "crepes"
+"id": "crepes",
+"g": [
+"Française"
+]
 },
 {
 "t": "Gâteau patate réunionnais",
@@ -3658,7 +4076,10 @@
 "n": [
 "*Astuce : meilleur le lendemain, quand il est bien ferme. Avec une boule de glace coco ou un rhum arrangé vanille.*"
 ],
-"id": "gateau-patate-reunionnais"
+"id": "gateau-patate-reunionnais",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Moelleux au citron",
@@ -3688,7 +4109,10 @@
 "n": [
 "*Astuce : version citron vert, 3 citrons verts à la place des citrons jaunes.*"
 ],
-"id": "moelleux-au-citron"
+"id": "moelleux-au-citron",
+"g": [
+"Française"
+]
 },
 {
 "t": "Clafoutis aux fruits",
@@ -3715,7 +4139,10 @@
 "n": [
 "*Astuce : version créole, mangue ou ananas, et 20 cl de lait de coco à la place de la moitié du lait.*"
 ],
-"id": "clafoutis-aux-fruits"
+"id": "clafoutis-aux-fruits",
+"g": [
+"Française"
+]
 },
 {
 "t": "Madeleines à la fleur d'oranger",
@@ -3741,7 +4168,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "madeleines-a-la-fleur-d-oranger"
+"id": "madeleines-a-la-fleur-d-oranger",
+"g": [
+"Française"
+]
 },
 {
 "t": "Gâteau aux fruits rouges",
@@ -3769,7 +4199,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "gateau-aux-fruits-rouges"
+"id": "gateau-aux-fruits-rouges",
+"g": [
+"Française"
+]
 },
 {
 "t": "Mousse au chocolat",
@@ -3793,7 +4226,10 @@
 "*Astuce : plus le chocolat est noir, plus la mousse est ferme.*",
 "*D'après « Mousse au chocolat facile », Marmiton.*"
 ],
-"id": "mousse-au-chocolat"
+"id": "mousse-au-chocolat",
+"g": [
+"Française"
+]
 },
 {
 "t": "Riz au lait de coco",
@@ -3812,7 +4248,11 @@
 "Cuire 30 à 35 min à feu très doux en remuant souvent, jusqu'à ce que ce soit crémeux.",
 "Servir tiède ou froid, avec des rondelles de banane."
 ],
-"id": "riz-au-lait-de-coco"
+"id": "riz-au-lait-de-coco",
+"g": [
+"Créole & Réunion",
+"Exotique"
+]
 },
 {
 "t": "Crème brûlée à la vanille Bourbon",
@@ -3837,7 +4277,10 @@
 "n": [
 "*Astuce : les blancs restants servent à faire les meringues du carnet.*"
 ],
-"id": "creme-brulee-a-la-vanille-bourbon"
+"id": "creme-brulee-a-la-vanille-bourbon",
+"g": [
+"Française"
+]
 },
 {
 "t": "Panna cotta coco-passion",
@@ -3864,7 +4307,11 @@
 "n": [
 "*Astuce : ajouter quelques dés de mangue sur le coulis pour une version plus fruitée.*"
 ],
-"id": "panna-cotta-coco-passion"
+"id": "panna-cotta-coco-passion",
+"g": [
+"Italienne",
+"Exotique"
+]
 },
 {
 "t": "Panna cotta vanille et coulis de fruits rouges",
@@ -3888,7 +4335,10 @@
 "Répartir dans 6 verrines et laisser prendre au moins 4 h au frigo.",
 "Coulis : mixer les fruits rouges avec le sucre et le jus de citron, filtrer. Napper au moment de servir."
 ],
-"id": "panna-cotta-vanille-et-coulis-de-fruits-rouges"
+"id": "panna-cotta-vanille-et-coulis-de-fruits-rouges",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Panna cotta mangue et citron vert",
@@ -3912,7 +4362,11 @@
 "Répartir dans 6 verrines et laisser prendre au moins 4 h au frigo.",
 "Coulis : mixer la chair de la mangue avec le jus du citron vert et le sucre. Napper au moment de servir."
 ],
-"id": "panna-cotta-mangue-et-citron-vert"
+"id": "panna-cotta-mangue-et-citron-vert",
+"g": [
+"Italienne",
+"Exotique"
+]
 },
 {
 "t": "Panna cotta caramel au beurre salé",
@@ -3940,7 +4394,10 @@
 "n": [
 "*Astuce : avec quelques noix de pécan ou cacahuètes concassées par-dessus.*"
 ],
-"id": "panna-cotta-caramel-au-beurre-sale"
+"id": "panna-cotta-caramel-au-beurre-sale",
+"g": [
+"Italienne"
+]
 },
 {
 "t": "Mousse au citron",
@@ -3965,7 +4422,10 @@
 "*Astuce : quelques biscuits spéculoos émiettés au fond des verrines.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "mousse-au-citron"
+"id": "mousse-au-citron",
+"g": [
+"Française"
+]
 },
 {
 "t": "Riz au lait, caramel au beurre salé",
@@ -3992,7 +4452,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "riz-au-lait-caramel-au-beurre-sale"
+"id": "riz-au-lait-caramel-au-beurre-sale",
+"g": [
+"Française"
+]
 },
 {
 "t": "Petits pots de crème à la fleur d'oranger",
@@ -4017,7 +4480,10 @@
 "*Astuce : les blancs restants servent à faire les meringues du carnet.*",
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "petits-pots-de-creme-a-la-fleur-d-oranger"
+"id": "petits-pots-de-creme-a-la-fleur-d-oranger",
+"g": [
+"Française"
+]
 },
 {
 "t": "Fromage blanc aux fruits",
@@ -4037,7 +4503,10 @@
 "n": [
 "*Idée des menus de @lapopoteducoin (Instagram) : recette maison.*"
 ],
-"id": "fromage-blanc-aux-fruits"
+"id": "fromage-blanc-aux-fruits",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte tatin",
@@ -4062,7 +4531,10 @@
 "n": [
 "*Astuce : avec de la crème fraîche épaisse ou une boule de glace vanille.*"
 ],
-"id": "tarte-tatin"
+"id": "tarte-tatin",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte aux pommes",
@@ -4088,7 +4560,10 @@
 "n": [
 "*Astuce : pour un nappage brillant, badigeonner de confiture d'abricot tiède à la sortie du four.*"
 ],
-"id": "tarte-aux-pommes"
+"id": "tarte-aux-pommes",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte au citron meringuée",
@@ -4116,7 +4591,10 @@
 "n": [
 "*Astuce : sans meringue, c'est une tarte au citron classique.*"
 ],
-"id": "tarte-au-citron-meringuee"
+"id": "tarte-au-citron-meringuee",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte aux fruits frais et crème pâtissière",
@@ -4141,7 +4619,10 @@
 "Étaler la crème froide sur le fond et disposer les fruits.",
 "Napper de confiture tiédie et laisser 1 h au frigo."
 ],
-"id": "tarte-aux-fruits-frais-et-creme-patissiere"
+"id": "tarte-aux-fruits-frais-et-creme-patissiere",
+"g": [
+"Française"
+]
 },
 {
 "t": "Tarte mascarpone aux fruits",
@@ -4166,7 +4647,10 @@
 "n": [
 "*Astuce : associations possibles, fraises-framboises, mangue-passion-citron vert, ananas-kiwi, pêches-abricots, figues-miel.*"
 ],
-"id": "tarte-mascarpone-aux-fruits"
+"id": "tarte-mascarpone-aux-fruits",
+"g": [
+"Française"
+]
 },
 {
 "t": "Cheesecake classique (New York)",
@@ -4193,7 +4677,10 @@
 "n": [
 "*Astuce : coulis de fruits rouges, mixer 300 g de fruits rouges avec 50 g de sucre et filtrer.*"
 ],
-"id": "cheesecake-classique-new-york"
+"id": "cheesecake-classique-new-york",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Cheesecake au citron et spéculoos",
@@ -4216,7 +4703,10 @@
 "Verser sur le fond et cuire 1 h à 150 °C.",
 "Laisser refroidir dans le four éteint, puis au moins 4 h au frigo."
 ],
-"id": "cheesecake-au-citron-et-speculoos"
+"id": "cheesecake-au-citron-et-speculoos",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Cheesecake mangue-passion sans cuisson",
@@ -4241,7 +4731,11 @@
 "Monter la crème en chantilly et l'incorporer. Verser sur le fond et laisser 4 h au frigo.",
 "Avant de servir, couvrir de mangue en dés et de pulpe de passion."
 ],
-"id": "cheesecake-mangue-passion-sans-cuisson"
+"id": "cheesecake-mangue-passion-sans-cuisson",
+"g": [
+"Américaine & tex-mex",
+"Exotique"
+]
 },
 {
 "t": "Cheesecake pêche, mascarpone et pistache (sans cuisson)",
@@ -4275,7 +4769,10 @@
 "*Astuce : hors saison, des pêches au sirop bien égouttées.*",
 "*Idée de @mandine.cuisine (Instagram) : sa recette n'est pas publiée, proportions maison.*"
 ],
-"id": "cheesecake-peche-mascarpone-et-pistache-sans-cuisson"
+"id": "cheesecake-peche-mascarpone-et-pistache-sans-cuisson",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Crumble aux pommes",
@@ -4301,7 +4798,10 @@
 "n": [
 "*Astuce : tiède, avec une boule de glace vanille.*"
 ],
-"id": "crumble-aux-pommes"
+"id": "crumble-aux-pommes",
+"g": [
+"Française"
+]
 },
 {
 "t": "Crumble pommes et fruits rouges",
@@ -4325,7 +4825,10 @@
 "Pâte à crumble : sabler du bout des doigts la farine, le sucre, le sel et le beurre en dés jusqu'à obtenir une grosse semoule. Ajouter la poudre d'amande.",
 "Parsemer et cuire 30 à 35 min."
 ],
-"id": "crumble-pommes-et-fruits-rouges"
+"id": "crumble-pommes-et-fruits-rouges",
+"g": [
+"Française"
+]
 },
 {
 "t": "Crumble exotique mangue, ananas et banane",
@@ -4349,7 +4852,10 @@
 "Pâte à crumble : sabler la farine, la noix de coco, le sucre et le beurre en dés.",
 "Parsemer et cuire 25 à 30 min."
 ],
-"id": "crumble-exotique-mangue-ananas-et-banane"
+"id": "crumble-exotique-mangue-ananas-et-banane",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Compote de pommes",
@@ -4369,7 +4875,10 @@
 "Couvrir et cuire 20 min à feu doux en remuant de temps en temps.",
 "Écraser à la fourchette ou mixer selon la texture voulue."
 ],
-"id": "compote-de-pommes"
+"id": "compote-de-pommes",
+"g": [
+"Française"
+]
 },
 {
 "t": "Compote de poires à la vanille",
@@ -4389,7 +4898,10 @@
 "Couvrir et cuire 15 à 20 min à feu doux.",
 "Retirer la gousse, écraser ou mixer."
 ],
-"id": "compote-de-poires-a-la-vanille"
+"id": "compote-de-poires-a-la-vanille",
+"g": [
+"Française"
+]
 },
 {
 "t": "Compote pommes-bananes",
@@ -4409,7 +4921,10 @@
 "Ajouter les bananes en rondelles et le jus de citron, cuire encore 5 à 10 min.",
 "Écraser ou mixer."
 ],
-"id": "compote-pommes-bananes"
+"id": "compote-pommes-bananes",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Pêches et abricots rôtis au miel",
@@ -4432,7 +4947,10 @@
 "Cuire 20 min en arrosant de jus à mi-cuisson, ajouter les amandes 5 min avant la fin.",
 "Servir tiède, avec une glace vanille ou un yaourt grec."
 ],
-"id": "peches-et-abricots-rotis-au-miel"
+"id": "peches-et-abricots-rotis-au-miel",
+"g": [
+"Française"
+]
 },
 {
 "t": "Bananes flambées au rhum",
@@ -4459,7 +4977,11 @@
 "n": [
 "*Astuce : sans flamber : laisser simplement réduire le rhum 1 min dans la poêle.*"
 ],
-"id": "bananes-flambees-au-rhum"
+"id": "bananes-flambees-au-rhum",
+"g": [
+"Créole & Réunion",
+"Exotique"
+]
 },
 {
 "t": "Salade de fruits exotiques",
@@ -4482,7 +5004,10 @@
 "Mélanger et laisser 30 min au frigo.",
 "Parsemer de menthe ciselée au moment de servir."
 ],
-"id": "salade-de-fruits-exotiques"
+"id": "salade-de-fruits-exotiques",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Pastèque, citron vert et menthe",
@@ -4503,7 +5028,10 @@
 "n": [
 "*Astuce : version sucrée-salée : ajouter quelques dés de feta.*"
 ],
-"id": "pasteque-citron-vert-et-menthe"
+"id": "pasteque-citron-vert-et-menthe",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Melon au sirop de vanille et citron vert",
@@ -4522,7 +5050,10 @@
 "Couper le melon en boules ou en dés.",
 "Arroser de sirop et laisser 30 min au frigo."
 ],
-"id": "melon-au-sirop-de-vanille-et-citron-vert"
+"id": "melon-au-sirop-de-vanille-et-citron-vert",
+"g": [
+"Française"
+]
 },
 {
 "t": "Sorbet mangue",
@@ -4543,7 +5074,10 @@
 "n": [
 "*Astuce : le mélange doit être bien froid avant de turbiner : le préparer la veille et le garder au frigo.*"
 ],
-"id": "sorbet-mangue"
+"id": "sorbet-mangue",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Sorbet passion",
@@ -4562,7 +5096,10 @@
 "Mélanger le jus de passion, le sirop et le jus de citron.",
 "Mettre 1 h au frigo pour que le mélange soit bien froid, puis verser dans la sorbetière et turbiner 20 à 30 min, jusqu'à ce que le sorbet soit pris. Mettre 1 h au congélateur avant de servir."
 ],
-"id": "sorbet-passion"
+"id": "sorbet-passion",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Sorbet fraise et fruits rouges",
@@ -4583,7 +5120,10 @@
 "n": [
 "*Astuce : le mélange doit être bien froid avant de turbiner : le préparer la veille et le garder au frigo.*"
 ],
-"id": "sorbet-fraise-et-fruits-rouges"
+"id": "sorbet-fraise-et-fruits-rouges",
+"g": [
+"Française"
+]
 },
 {
 "t": "Sorbet citron",
@@ -4605,7 +5145,10 @@
 "*Astuce : le sirop doit être bien froid : le préparer la veille et le garder au frigo.*",
 "*Recette classique à la sorbetière.*"
 ],
-"id": "sorbet-citron"
+"id": "sorbet-citron",
+"g": [
+"Française"
+]
 },
 {
 "t": "Sorbet letchi",
@@ -4627,7 +5170,10 @@
 "*Astuce : hors saison, 3 boîtes de letchis au sirop bien égouttés (et 60 g de sucre seulement).*",
 "*Recette classique à la sorbetière.*"
 ],
-"id": "sorbet-letchi"
+"id": "sorbet-letchi",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Sorbet ananas-citron vert",
@@ -4649,7 +5195,10 @@
 "n": [
 "*Recette classique à la sorbetière.*"
 ],
-"id": "sorbet-ananas-citron-vert"
+"id": "sorbet-ananas-citron-vert",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Sorbet melon",
@@ -4670,7 +5219,10 @@
 "*Astuce : servi dans une demi-coque de melon, avec quelques feuilles de menthe.*",
 "*Recette classique à la sorbetière.*"
 ],
-"id": "sorbet-melon"
+"id": "sorbet-melon",
+"g": [
+"Française"
+]
 },
 {
 "t": "Sorbet framboise",
@@ -4691,7 +5243,10 @@
 "n": [
 "*Recette classique à la sorbetière.*"
 ],
-"id": "sorbet-framboise"
+"id": "sorbet-framboise",
+"g": [
+"Française"
+]
 },
 {
 "t": "Sorbet goyave rose",
@@ -4712,7 +5267,11 @@
 "n": [
 "*Recette classique à la sorbetière.*"
 ],
-"id": "sorbet-goyave-rose"
+"id": "sorbet-goyave-rose",
+"g": [
+"Créole & Réunion",
+"Exotique"
+]
 },
 {
 "t": "Sorbet coco de Guadeloupe",
@@ -4738,7 +5297,10 @@
 "*Astuce : la menthe ne fait pas partie de la recette traditionnelle : ajouter quelques feuilles au service si vous aimez.*",
 "*Recette traditionnelle des plages de Guadeloupe, faite à l'origine dans une sorbetière à manivelle avec glace et gros sel.*"
 ],
-"id": "sorbet-coco-de-guadeloupe"
+"id": "sorbet-coco-de-guadeloupe",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Mojito",
@@ -4759,7 +5321,10 @@
 "Remplir de glace pilée et verser le rhum.",
 "Compléter d'eau gazeuse, mélanger de bas en haut et décorer d'une tige de menthe."
 ],
-"id": "mojito"
+"id": "mojito",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Piña colada",
@@ -4781,7 +5346,10 @@
 "n": [
 "*Astuce : version fraîche, remplacer le jus par 75 g d'ananas Victoria mixé.*"
 ],
-"id": "pina-colada"
+"id": "pina-colada",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Cosmopolitan",
@@ -4801,7 +5369,10 @@
 "Secouer 10 secondes et filtrer dans un verre à cocktail bien froid.",
 "Décorer d'un zeste d'orange."
 ],
-"id": "cosmopolitan"
+"id": "cosmopolitan",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Sex on the Beach",
@@ -4822,7 +5393,10 @@
 "Verser doucement le jus de cranberry par-dessus pour créer un dégradé.",
 "Décorer d'une rondelle d'orange."
 ],
-"id": "sex-on-the-beach"
+"id": "sex-on-the-beach",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Moscow Mule",
@@ -4845,7 +5419,10 @@
 "n": [
 "*Astuce : sans ginger beer, ginger ale + 1 c.c. de sirop de gingembre maison.*"
 ],
-"id": "moscow-mule"
+"id": "moscow-mule",
+"g": [
+"Américaine & tex-mex"
+]
 },
 {
 "t": "Ti punch",
@@ -4866,7 +5443,10 @@
 "n": [
 "*Astuce : avec un rhum arrangé maison (combava, passion) à la place du rhum blanc.*"
 ],
-"id": "ti-punch"
+"id": "ti-punch",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Planteur",
@@ -4893,7 +5473,10 @@
 "n": [
 "*Astuce : pour une soirée, multiplier les doses en pichet et laisser 1 h au frigo.*"
 ],
-"id": "planteur"
+"id": "planteur",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Mojito au letchi",
@@ -4915,7 +5498,10 @@
 "Remplir de glace pilée, verser le rhum et le sirop de letchi.",
 "Compléter d'eau gazeuse et mélanger de bas en haut."
 ],
-"id": "mojito-au-letchi"
+"id": "mojito-au-letchi",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Daiquiri à la mangue",
@@ -4934,7 +5520,10 @@
 "Mixer jusqu'à obtenir une texture de granité.",
 "Servir aussitôt dans un verre à cocktail."
 ],
-"id": "daiquiri-a-la-mangue"
+"id": "daiquiri-a-la-mangue",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Rhum passion-ananas",
@@ -4954,7 +5543,10 @@
 "Secouer 10 secondes.",
 "Servir sur glaçons avec quelques graines de passion."
 ],
-"id": "rhum-passion-ananas"
+"id": "rhum-passion-ananas",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Punch coco",
@@ -4978,7 +5570,10 @@
 "n": [
 "*Astuce : en bouteille (1 L, environ 10 petits verres), 30 cl de rhum, 40 cl de lait de coco, 1 boîte de lait concentré sucré (397 g) et 1 gousse de vanille. Mixer et laisser 2 h au frigo.*"
 ],
-"id": "punch-coco"
+"id": "punch-coco",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "1. Letchi Vanille Bourbon",
@@ -5005,7 +5600,10 @@
 "**En rhum 55–62°** : très bien adapté. Filtrer dès J25.",
 "**Si un ingrédient manque** : sans letchis, prendre la pulpe de 6 fruits de la passion."
 ],
-"id": "1-letchi-vanille-bourbon"
+"id": "1-letchi-vanille-bourbon",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "2. Combava, gingembre et citronnelle",
@@ -5034,7 +5632,10 @@
 "**En rhum 55–62°** : retirer le combava dès J7 et le gingembre à J15.",
 "**Si un ingrédient manque** : sans combava, prendre le zeste d'1 citron vert et d'1 orange."
 ],
-"id": "2-combava-gingembre-et-citronnelle"
+"id": "2-combava-gingembre-et-citronnelle",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "6. Café, vanille et orange",
@@ -5063,7 +5664,10 @@
 "**En rhum 55–62°** : retirer le café dès J5.",
 "**Si un ingrédient manque** : le Bourbon Pointu est rare et cher, un café local classique ou un bon arabica suffit."
 ],
-"id": "6-cafe-vanille-et-orange"
+"id": "6-cafe-vanille-et-orange",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "7. Passion, citron vert et baies roses",
@@ -5091,7 +5695,10 @@
 "**En rhum 55–62°** : très bien adapté, rien à changer.",
 "**Si un ingrédient manque** : sans fruits de la passion, prendre 300 g de pitaya rouge (goût plus doux, moins acidulé)."
 ],
-"id": "7-passion-citron-vert-et-baies-roses"
+"id": "7-passion-citron-vert-et-baies-roses",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "8. Banane et vanille",
@@ -5118,7 +5725,10 @@
 "**En rhum 55–62°** : bien adapté, ajouter 20 g de sucre.",
 "**Si un ingrédient manque** : version banane flambée, caraméliser les rondelles 3 min à la poêle avec la moitié du sucre avant de les mettre dans le bocal."
 ],
-"id": "8-banane-et-vanille"
+"id": "8-banane-et-vanille",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "9. Goyave rose",
@@ -5145,7 +5755,10 @@
 "**En rhum 55–62°** : très bien adapté, rien à changer.",
 "**Si un ingrédient manque** : avec des goyaves blanches, même recette, le goût est plus doux."
 ],
-"id": "9-goyave-rose"
+"id": "9-goyave-rose",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "10. Goyavier",
@@ -5170,7 +5783,10 @@
 "**En rhum 55–62°** : très bien adapté, ajouter 20 g de sucre.",
 "**Si un ingrédient manque** : saison de mars à juin. Hors saison, des goyaviers surgelés décongelés et bien égouttés."
 ],
-"id": "10-goyavier"
+"id": "10-goyavier",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "12. Coco et vanille",
@@ -5195,7 +5811,10 @@
 "**En rhum 55–62°** : bien adapté, rien à changer.",
 "**Si un ingrédient manque** : 150 g de noix de coco râpée non sucrée, bien filtrer."
 ],
-"id": "12-coco-et-vanille"
+"id": "12-coco-et-vanille",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "13. Bibasse et cannelle",
@@ -5222,7 +5841,10 @@
 "**En rhum 55–62°** : bien adapté, rien à changer.",
 "**Si un ingrédient manque** : saison d'août à octobre. À défaut, des abricots bien mûrs."
 ],
-"id": "13-bibasse-et-cannelle"
+"id": "13-bibasse-et-cannelle",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "11. Vanille Bourbon",
@@ -5247,7 +5869,10 @@
 "**En rhum 55–62°** : très bien adapté, rien à changer.",
 "**Si un ingrédient manque** : 2 gousses suffisent si elles sont bien grasses. Les gousses retirées parfument un pot de sucre."
 ],
-"id": "11-vanille-bourbon"
+"id": "11-vanille-bourbon",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "3. Mangue José et passion",
@@ -5273,7 +5898,10 @@
 "**En rhum 55–62°** : très bien adapté, le jus des fruits adoucit l'alcool.",
 "**Si un ingrédient manque** : si les José ne sont pas mûres ou trop chères, prendre une mangue Américaine, ou 150 g de mangue séchée (mettre alors 60 g de sucre)."
 ],
-"id": "3-mangue-jose-et-passion"
+"id": "3-mangue-jose-et-passion",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "4. Ananas Victoria rôti et épices",
@@ -5300,7 +5928,10 @@
 "**En rhum 55–62°** : très bien adapté. Retirer les clous de girofle dès J20.",
 "**Si un ingrédient manque** : un ananas classique bien mûr, avec 20 g de sucre en plus."
 ],
-"id": "4-ananas-victoria-roti-et-epices"
+"id": "4-ananas-victoria-roti-et-epices",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "5. Rhum Lontan aux fruits secs",
@@ -5329,7 +5960,10 @@
 "**En rhum 55–62°** : déconseillé, on trouve peu d'ambrés à ce degré. Rester entre 40 et 50°.",
 "**Si un ingrédient manque** : sans pruneaux, prendre 100 g de dattes dénoyautées."
 ],
-"id": "5-rhum-lontan-aux-fruits-secs"
+"id": "5-rhum-lontan-aux-fruits-secs",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Smoothie banane",
@@ -5349,7 +5983,10 @@
 "Mixer jusqu'à ce que ce soit mousseux.",
 "Servir aussitôt."
 ],
-"id": "smoothie-banane"
+"id": "smoothie-banane",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie ananas-coco",
@@ -5368,7 +6005,10 @@
 "Mixer avec le lait de coco, le jus, le jus du citron vert et les glaçons.",
 "Servir aussitôt."
 ],
-"id": "smoothie-ananas-coco"
+"id": "smoothie-ananas-coco",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie mangue-passion",
@@ -5387,7 +6027,10 @@
 "Ajouter la pulpe du fruit de la passion et mélanger à la cuillère (les graines restent entières).",
 "Servir aussitôt."
 ],
-"id": "smoothie-mangue-passion"
+"id": "smoothie-mangue-passion",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie letchi, coco et citron vert",
@@ -5407,7 +6050,10 @@
 "Mixer finement.",
 "Servir aussitôt."
 ],
-"id": "smoothie-letchi-coco-et-citron-vert"
+"id": "smoothie-letchi-coco-et-citron-vert",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie goyave-banane",
@@ -5427,7 +6073,10 @@
 "Remixer avec la banane, le sucre, le jus de citron vert et les glaçons.",
 "Servir aussitôt."
 ],
-"id": "smoothie-goyave-banane"
+"id": "smoothie-goyave-banane",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie melon-menthe",
@@ -5446,7 +6095,10 @@
 "Mixer avec la menthe, le jus de citron, l'eau et les glaçons.",
 "Servir aussitôt."
 ],
-"id": "smoothie-melon-menthe"
+"id": "smoothie-melon-menthe",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie pastèque-fraise",
@@ -5465,7 +6117,10 @@
 "Mixer avec le jus du citron vert, la menthe et les glaçons.",
 "Servir aussitôt."
 ],
-"id": "smoothie-pasteque-fraise"
+"id": "smoothie-pasteque-fraise",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie fruits rouges-banane",
@@ -5484,7 +6139,10 @@
 "Mixer jusqu'à ce que ce soit lisse.",
 "Servir aussitôt."
 ],
-"id": "smoothie-fruits-rouges-banane"
+"id": "smoothie-fruits-rouges-banane",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Smoothie tropical (mangue, ananas, banane, passion)",
@@ -5504,7 +6162,10 @@
 "Ajouter la pulpe du fruit de la passion, mélanger.",
 "Servir aussitôt."
 ],
-"id": "smoothie-tropical-mangue-ananas-banane-passion"
+"id": "smoothie-tropical-mangue-ananas-banane-passion",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Sirop de canne maison",
@@ -5523,7 +6184,10 @@
 "n": [
 "*Astuce : pour le ti punch, les cocktails et pour ajuster les rhums arrangés.*"
 ],
-"id": "sirop-de-canne-maison"
+"id": "sirop-de-canne-maison",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Sirop de gingembre",
@@ -5544,7 +6208,10 @@
 "n": [
 "*Astuce : 2 c.s. dans un verre d'eau gazeuse, et c'est un ginger ale maison.*"
 ],
-"id": "sirop-de-gingembre"
+"id": "sirop-de-gingembre",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Sirop de fruit de la passion",
@@ -5565,7 +6232,10 @@
 "n": [
 "*Astuce : dans de l'eau fraîche, sur une glace ou dans un ti punch.*"
 ],
-"id": "sirop-de-fruit-de-la-passion"
+"id": "sirop-de-fruit-de-la-passion",
+"g": [
+"Exotique"
+]
 },
 {
 "t": "Sirop de menthe",
@@ -5585,7 +6255,10 @@
 "n": [
 "*Astuce : le sirop maison n'est pas vert fluo, c'est normal, il n'a pas de colorant.*"
 ],
-"id": "sirop-de-menthe"
+"id": "sirop-de-menthe",
+"g": [
+"Créole & Réunion"
+]
 },
 {
 "t": "Sirop de citronnelle",
@@ -5606,6 +6279,9 @@
 "n": [
 "*Astuce : avec de l'eau gazeuse et des glaçons, ou dans un mojito.*"
 ],
-"id": "sirop-de-citronnelle"
+"id": "sirop-de-citronnelle",
+"g": [
+"Française"
+]
 }
 ]

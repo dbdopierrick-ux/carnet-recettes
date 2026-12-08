@@ -41,6 +41,13 @@ button{cursor:pointer}
 .wrap{max-width:1000px;margin:0 auto;padding:16px max(4vw,14px)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
 .chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;font-size:15px}
+.chip.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.clab{flex:none;align-self:center;font-size:13px;color:var(--mut);font-weight:700;margin-right:2px}
+.stags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.stags button{border:0;border-radius:999px;padding:5px 12px;font-size:14px;background:rgba(255,255,255,.16);color:inherit;min-height:32px}
+.fs{display:flex;flex-wrap:wrap;gap:8px 16px}
+.fs label{display:flex;align-items:center;gap:6px;font-size:15px;min-height:36px}
+.fs input{width:20px;height:20px}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grp{margin:22px 0 6px;font-size:22px}
 .sub{margin:14px 0 4px;color:var(--mut);font-size:13px;font-weight:700;letter-spacing:.02em}
@@ -343,7 +350,12 @@ const DEFAULT_RECENT={};
 ['salade-de-lentilles-lardons-et-feta','quiche-lorraine','torsades-lardons-creme','spaghetti-bolognaise','steak-pommes-sautees-et-haricots-verts','pancakes-de-carottes-au-cumin'].forEach(i=>DEFAULT_RECENT[i]='2026-11-25');
 ['salade-de-lentilles-mangue-et-saumon-fume','wrap-poulet-curry-et-mangue','salade-de-pates-jambon-de-pays-melon-et-mozza','tarte-fine-a-la-tomate-et-a-la-moutarde','croque-monsieur','parmentier-de-legumes','cari-poulet-aux-pommes-de-terre','riz-cantonais-maison','rougail-boucane','colin-en-papillote-citron-et-petits-legumes','couscous-poulet-legumes','poulet-curry-coco-et-ananas','chili-creole','porc-au-caramel','roti-de-porc-miel-moutarde','colin-creme-moutarde-et-haricots-verts','veloute-de-petits-pois-a-la-menthe','carottes-rapees-au-citron','concombres-a-la-creme','gateau-a-la-banane','clafoutis-aux-fruits','salade-de-fruits-exotiques'].forEach(i=>DEFAULT_RECENT[i]='2026-12-02');
 ST.recent={...DEFAULT_RECENT};
-let view='carnet',cat='Tout',menuShop='all',frCat='repas';
+let view='carnet',cat='Tout',sub='',sty='',menuShop='all',frCat='repas';
+const STYLES=['Créole & Réunion','Française','Italienne','Méditerranée & Orient','Asiatique & curry','Américaine & tex-mex','Exotique'];
+const MEATS=['Poulet','Lardons','Jambon cru','Jambon','Chorizo','Saucisses','Boucané','Porc','Veau','Bœuf','Canard','Saumon fumé','Truite fumée','Saumon','Colin','Crevettes','Anchois'];
+function totalMin(r){const m=(r.m||'').split('·')[0];let t=0;for(const seg of m.split('+')){if(/frigo|cong|repos|marinade|turbin|infusion|four\b.*\)|\(/i.test(seg))continue;const h=seg.match(/(\d+)\s*h(?:\s*(\d+))?/);const mi=seg.match(/(\d+)\s*min/);if(h)t+=(+h[1])*60+(+(h[2]||0));else if(mi)t+=+mi[1]}return t||999}
+function tagsOf(r){const g=[...(r.g||[])];if(r.c!=='Boissons'&&!MEATS.some(k=>keys(r).has(k)))g.push('Végétarien');if(totalMin(r)<=30)g.push('Rapide (30 min)');return g}
+const subName=s=>(s||'').split('·').pop().trim();
 let db=null,dbState=(window.claude&&window.claude.use)?'wait':'local';
 
 function rebuild(){
@@ -363,7 +375,7 @@ function keys(r){
 }
 const mainKeys=r=>[...keys(r).values()].filter(d=>!d.b);
 const isRecent=id=>ST.recent[id]&&daysSince(ST.recent[id])<RECENT_DAYS;
-function searchText(r){return r._n||(r._n={t:norm(r.t),i:norm((r.ing||[]).join(' ')),s:norm((r.s||'')+' '+r.c)})}
+function searchText(r){return r._n||(r._n={t:norm(r.t),i:norm((r.ing||[]).join(' ')),s:norm((r.s||'')+' '+r.c+' '+(r.g||[]).join(' '))})}
 
 /* Storage */
 const LS='carnet-recettes-v1';
@@ -376,7 +388,7 @@ function saveState(){
   saveT=setTimeout(()=>{ if(db) db.doc('etat/reglages').set(JSON.parse(JSON.stringify(ST))).catch(e=>toast('Sauvegarde impossible : '+e.message)); },700);
 }
 async function saveRecipe(r){
-  const o={t:r.t,c:r.c,s:r.s||'',m:r.m||'',d:r.d||[],ing:r.ing||[],prep:r.prep||[],n:r.n||[],maj:today()};
+  const o={t:r.t,c:r.c,s:r.s||'',g:r.g||[],m:r.m||'',d:r.d||[],ing:r.ing||[],prep:r.prep||[],n:r.n||[],maj:today()};
   OVR[r.id]=o;rebuild();lsSave();
   if(db){try{await db.doc('recettes/'+r.id).set(o)}catch(e){toast('Pas sauvegardé en ligne : '+e.message)}}
 }
@@ -449,13 +461,25 @@ function renderCarnet(){
   const counts={};RECIPES.forEach(r=>counts[r.c]=(counts[r.c]||0)+1);
   let h=syncNote()+`<div class="bar"><button class="btn cur" id="add">+ Ajouter une recette</button><span class="note">Touche une recette pour l'ouvrir.</span></div>`;
   h+=`<div class="chips">${['Tout',...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" data-cat="${esc(c)}">${esc(c)}${c!=='Tout'?' · '+(counts[c]||0):''}</button>`).join('')}</div>`;
+  const inCat=RECIPES.filter(r=>cat==='Tout'||r.c===cat);
+  const subs=[...new Set(inCat.map(r=>r.s).filter(Boolean))];
+  if(cat!=='Tout'&&subs.length>1)h+=`<div class="chips"><span class="clab">Type</span>${['',...subs].map(x=>`<button class="chip sm ${x===sub?'on':''}" data-sub="${esc(x)}">${x?esc(subName(x))+' · '+inCat.filter(r=>r.s===x).length:'Tous'}</button>`).join('')}</div>`;
+  const pool=inCat.filter(r=>!sub||r.s===sub);
+  const tc={};pool.forEach(r=>tagsOf(r).forEach(t=>tc[t]=(tc[t]||0)+1));
+  const tl=[...STYLES,'Végétarien','Rapide (30 min)'].filter(t=>tc[t]);
+  if(tl.length)h+=`<div class="chips"><span class="clab">Style</span>${['',...tl].map(x=>`<button class="chip sm ${x===sty?'on':''}" data-sty="${esc(x)}">${x?esc(x)+' · '+tc[x]:'Tous'}</button>`).join('')}</div>`;
+  let shown=0;
   let lastC='',lastS='';
   for(const r of RECIPES){
     if(cat!=='Tout'&&r.c!==cat)continue;
+    if(sub&&r.s!==sub)continue;
+    if(sty&&!tagsOf(r).includes(sty))continue;
+    shown++;
     if(r.c!==lastC){h+=`<h2 class="grp">${esc(r.c)}</h2>`;lastC=r.c;lastS=''}
     if((r.s||'')!==lastS){lastS=r.s||'';if(lastS)h+=`<div class="sub">${esc(lastS)}</div>`}
     h+=rowHTML(r);
   }
+  if(!shown)h+='<p class="empty">Aucune recette avec ces filtres.</p>';
   h+=`<details class="box" style="margin-top:28px"><summary><b>Sauvegarde et transfert</b></summary>
   <p class="note">${dbState==='on'?'Tes recettes ajoutées et tes réglages sont sauvegardés en ligne sur ton compte Claude.':'Tes recettes ajoutées et tes réglages sont gardés sur cet appareil.'} Pour les passer sur un autre appareil (ordi, téléphone), copie ta sauvegarde ici puis colle-la là-bas.</p>
   <div class="bar"><button class="btn alt sm" id="exp">Copier ma sauvegarde</button>${IN_CLAUDE?'':'<button class="btn alt sm" id="dlb">Télécharger le fichier</button>'}</div>
@@ -507,6 +531,17 @@ function scaleLine(l,f){
 }
 function setServ(id,n){const r=BYID[id];const b=basePortions(r);if(!b)return;n=Math.max(1,Math.min(30,n));ST.serv=ST.serv||{};if(n===b.n)delete ST.serv[id];else ST.serv[id]=n;saveState()}
 
+function similar(r,n=6){
+  const tg=new Set(r.g||[]),mk=new Set(mainKeys(r).filter(d=>!COMMON.has(d.l)).map(d=>d.l));
+  const out=[];
+  for(const x of RECIPES){if(x===r||x.c!==r.c)continue;
+    let sc=0;if(r.s&&x.s===r.s)sc+=3;(x.g||[]).forEach(t=>{if(tg.has(t))sc+=2});
+    mainKeys(x).forEach(d=>{if(mk.has(d.l))sc+=1.2});
+    if(sc>=2.4)out.push({x,sc})}
+  return out.sort((a,b)=>b.sc-a.sc).slice(0,n).map(o=>o.x);
+}
+function similarHTML(r){const L=similar(r);if(!L.length)return'';return `<h3>Recettes similaires</h3>${L.map(x=>rowHTML(x)).join('')}`}
+
 /* Recipe sheet */
 function openRecipe(id){
   const r=BYID[id];if(!r){closeSheet();return}
@@ -517,13 +552,15 @@ function openRecipe(id){
   const rec=isRecent(id);
   $('#sheet').innerHTML=`<div class="sh"><div class="in"><button class="back" data-close>← Retour</button>
   <div class="note" style="color:inherit;opacity:.8">${esc(r.c)}${r.s?' · '+esc(r.s):''}</div>
-  <h2>${esc(r.t)}</h2><div class="meta">${esc(r.m||'')}</div></div></div>
+  <h2>${esc(r.t)}</h2><div class="meta">${esc(r.m||'')}</div>
+  <div class="stags">${tagsOf(r).map(t=>`<button data-gosty="${esc(t)}" data-gocat="${esc(r.c)}">${esc(t)}</button>`).join('')}${r.s?`<button data-gosub="${esc(r.s)}" data-gocat="${esc(r.c)}">${esc(subName(r.s))}</button>`:''}</div></div></div>
   <div class="sb">${(r.d||[]).map(p=>`<p>${esc(p)}</p>`).join('')}
   ${bp?`<div class="pp"><span>Pour</span><button class="ib" data-serv="${esc(id)}" data-dv="-1" aria-label="Moins">−</button><b>${sv} ${bp.u==='verre'?(sv>1?'verres':'verre'):(sv>1?'personnes':'personne')}</b><button class="ib" data-serv="${esc(id)}" data-dv="1" aria-label="Plus">+</button>${f!==1?`<button class="btn alt sm" data-serv="${esc(id)}" data-reset="1">Revenir à ${bp.n}</button>`:''}</div>${f!==1?`<p class="note">Quantités recalculées pour ${sv} (recette d'origine pour ${bp.n}). Les quantités écrites dans les étapes restent celles d'origine. Ce choix s'applique aussi au menu et à la liste de courses.</p>`:''}`:''}
   <h3>Ingrédients</h3><ul class="ing">${ing||'<li>—</li>'}</ul>
   <h3>Préparation</h3><ol class="st">${prep||'<li>—</li>'}</ol>
   ${(r.n||[]).length?`<h3>Notes</h3><div class="nt">${r.n.map(p=>`<p>${esc(p.replace(/\*\*/g,'').replace(/^\*(.*)\*$/,'$1'))}</p>`).join('')}</div>`:''}
-  <div class="bar" style="margin-top:28px"><button class="btn" data-edit="${esc(id)}">Modifier</button>
+  ${similarHTML(r)}
+  <div class="bar" style="margin-top:28px"><button class="btn" data-edit=""${esc(id)}">Modifier</button>
   <button class="btn alt" data-recent="${esc(id)}">${rec?'✓ Fait le '+esc(ST.recent[id].split('-').reverse().join('/'))+' (annuler)':'Je l\'ai fait récemment'}</button></div>
   <p class="note">Les recettes marquées « faites récemment » ne sont pas proposées dans les menus pendant ${RECENT_DAYS} jours.</p></div>`;
   $('#sheet').classList.add('on');$('#sheet').scrollTop=0;document.body.style.overflow='hidden';
@@ -539,6 +576,8 @@ function editRecipe(id){
   <label class="f" for="ft">Nom</label><input class="fi" id="ft" required value="${esc(r.t)}">
   <label class="f" for="fc">Catégorie</label><select class="fi" id="fc">${CATS.map(c=>`<option ${c===r.c?'selected':''}>${esc(c)}</option>`).join('')}</select>
   <label class="f" for="fs">Sous-catégorie</label><input class="fi" id="fs" list="subs" value="${esc(r.s||'')}"><datalist id="subs">${subs.map(s=>`<option value="${esc(s)}">`).join('')}</datalist>
+  <span class="f">Style</span><div class="fs">${STYLES.map(t=>`<label><input type="checkbox" class="fsty" value="${esc(t)}" ${(r.g||[]).includes(t)?'checked':''}>${esc(t)}</label>`).join('')}</div>
+  <p class="note">« Végétarien » et « Rapide » se calculent tout seuls.</p>
   <label class="f" for="fm">Temps et portions</label><input class="fi" id="fm" value="${esc(r.m||'')}" placeholder="15 min + 30 min · 4 personnes">
   <p class="note">Rappel : entrées pour 2, plats pour 4, desserts pour 6.</p>
   <label class="f" for="fi">Ingrédients</label><textarea class="fi" id="fi" rows="10" placeholder="500 g de tomates&#10;1 oignon&#10;2 gousses d'ail*">${esc((r.ing||[]).join('\n'))}</textarea>
@@ -555,7 +594,7 @@ function editRecipe(id){
     let nid=id;
     if(!nid){nid=slug(t);let k=2;while(BYID[nid])nid=slug(t)+'-'+k++}
     const prev=BYID[nid]||{};
-    await saveRecipe({id:nid,t,c:$('#fc').value,s:$('#fs').value.trim(),m:$('#fm').value.trim(),d:prev.d||[],ing:lines($('#fi').value),prep:lines($('#fp').value),n:lines($('#fn').value)});
+    await saveRecipe({id:nid,t,c:$('#fc').value,s:$('#fs').value.trim(),g:[...document.querySelectorAll('.fsty:checked')].map(x=>x.value),m:$('#fm').value.trim(),d:prev.d||[],ing:lines($('#fi').value),prep:lines($('#fp').value),n:lines($('#fn').value)});
     toast('Recette enregistrée');location.hash='r-'+nid;openRecipe(nid);
   });
 }
@@ -759,7 +798,10 @@ document.addEventListener('click',async e=>{
     if(ds.cancel){location.hash='r-'+ds.cancel;openRecipe(ds.cancel);return}
     if(history.length>1&&document.referrer!==undefined&&location.hash.startsWith('#r-'))location.hash=view;else location.hash=view;closeSheet();render();return}
   if(ds.serv){const r=BYID[ds.serv];const b=basePortions(r);if(!b)return;setServ(ds.serv,ds.reset?b.n:servOf(r)+(+ds.dv));if($('#sheet').classList.contains('on')&&!editing){const y=$('#sheet').scrollTop;openRecipe(ds.serv);$('#sheet').scrollTop=y}else render();return}
-  if(ds.cat){cat=ds.cat;render();return}
+  if(ds.cat){cat=ds.cat;sub='';sty='';render();return}
+  if(ds.sub!==undefined){sub=ds.sub;render();return}
+  if(ds.sty!==undefined){sty=ds.sty;render();return}
+  if(ds.gocat){cat=ds.gocat;sub=ds.gosub||'';sty=ds.gosty||'';$('#q').value='';view='carnet';location.hash='carnet';window.scrollTo(0,0);return}
   if(t.id==='add'){editRecipe(null);return}
   if(t.id==='exp'){try{await navigator.clipboard.writeText(backup());toast('Sauvegarde copiée')}catch(err){$('#imp').value=backup();$('#imp').select();toast('Copie bloquée : sélectionne le texte et copie-le')}return}
   if(t.id==='dlb'){try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([backup()],{type:'application/json'}));a.download='carnet-sauvegarde-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()}catch(err){}toast('Si rien ne se télécharge, utilise « Copier ma sauvegarde »');return}
