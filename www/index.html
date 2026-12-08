@@ -399,7 +399,7 @@ async function deleteRecipe(id){
 const IN_CLAUDE=!!(window.claude&&window.claude.use);
 const REMOTE_JSON='';/* URL publique de recettes.json (GitHub Pages), pour recevoir les nouvelles recettes sans réinstaller */
 /* Foyer : synchronisation en famille hors de Claude (Firebase), avec un code secret partagé */
-const FIREBASE_CONFIG=null;
+const FIREBASE_CONFIG={apiKey:"AIzaSyC0gGQ9kHwXBgrmxhj3rCaGqUxgBr_jlyE",authDomain:"carnet-de-recettes-9f300.firebaseapp.com",projectId:"carnet-de-recettes-9f300",storageBucket:"carnet-de-recettes-9f300.firebasestorage.app",messagingSenderId:"943860179170",appId:"1:943860179170:web:4fec7136f66d72fb39febb"};
 const FKEY='carnet-foyer';
 const getFoyer=()=>{try{return localStorage.getItem(FKEY)||''}catch(e){return''}};
 const setFoyer=c=>{try{c?localStorage.setItem(FKEY,c):localStorage.removeItem(FKEY)}catch(e){}};
