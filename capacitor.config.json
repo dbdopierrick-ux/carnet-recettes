@@ -1,0 +1,6 @@
+{
+  "appId": "fr.carnet.recettes",
+  "appName": "Carnet de recettes",
+  "webDir": "www",
+  "android": { "backgroundColor": "#4f1a45" }
+}
