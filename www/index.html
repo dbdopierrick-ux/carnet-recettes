@@ -355,6 +355,9 @@ const STYLES=['Créole & Réunion','Française','Italienne','Méditerranée & Or
 const MEATS=['Poulet','Lardons','Jambon cru','Jambon','Chorizo','Saucisses','Boucané','Porc','Veau','Bœuf','Canard','Saumon fumé','Truite fumée','Saumon','Colin','Crevettes','Anchois'];
 function totalMin(r){const m=(r.m||'').split('·')[0];let t=0;for(const seg of m.split('+')){if(/frigo|cong|repos|marinade|turbin|infusion|four\b.*\)|\(/i.test(seg))continue;const h=seg.match(/(\d+)\s*h(?:\s*(\d+))?/);const mi=seg.match(/(\d+)\s*min/);if(h)t+=(+h[1])*60+(+(h[2]||0));else if(mi)t+=+mi[1]}return t||999}
 function tagsOf(r){const g=[...(r.g||[])];if(r.c!=='Boissons'&&!MEATS.some(k=>keys(r).has(k)))g.push('Végétarien');if(totalMin(r)<=30)g.push('Rapide (30 min)');return g}
+const isInsta=r=>/instagram/i.test(r.src||'')||(r.n||[]).some(x=>/instagram|@[a-z0-9_.]{3,}/i.test(x));
+const addedOn=r=>r.ajout||'';
+const isNew=r=>addedOn(r)&&daysSince(addedOn(r))<=45;
 const subName=s=>(s||'').split('·').pop().trim();
 let db=null,dbState=(window.claude&&window.claude.use)?'wait':'local';
 
@@ -388,7 +391,7 @@ function saveState(){
   saveT=setTimeout(()=>{ saveT=null; if(db) db.doc('etat/reglages').set(JSON.parse(JSON.stringify(ST))).catch(e=>toast('Sauvegarde impossible : '+e.message)); },700);
 }
 async function saveRecipe(r){
-  const o={t:r.t,c:r.c,s:r.s||'',g:r.g||[],m:r.m||'',d:r.d||[],ing:r.ing||[],prep:r.prep||[],n:r.n||[],maj:today()};
+  const o={t:r.t,c:r.c,s:r.s||'',g:r.g||[],src:r.src||'',ajout:r.ajout||'',m:r.m||'',d:r.d||[],ing:r.ing||[],prep:r.prep||[],n:r.n||[],maj:today()};
   OVR[r.id]=o;rebuild();lsSave();
   if(db){try{await db.doc('recettes/'+r.id).set(o)}catch(e){toast('Pas sauvegardé en ligne : '+e.message)}}
 }
@@ -489,7 +492,7 @@ function render(){
   if(view==='menus')renderMenus();else if(view==='frigo')renderFrigo();else renderCarnet();
 }
 function rowHTML(r,extra=''){
-  return `<button class="row" data-open="${esc(r.id)}"><span><b>${esc(r.t)}</b><small>${esc(r.m||'')}</small>${extra}</span>${isRecent(r.id)?'<span class="tag">fait récemment</span>':''}</button>`;
+  return `<button class="row" data-open="${esc(r.id)}"><span><b>${esc(r.t)}</b><small>${esc(r.m||'')}</small>${extra}</span>${isRecent(r.id)?'<span class="tag">fait récemment</span>':isNew(r)?'<span class="tag">nouveau</span>':''}</button>`;
 }
 function syncNote(){
   if(dbState==='on'||dbState==='local'||!IN_CLAUDE)return '';
@@ -504,18 +507,22 @@ function renderSearch(q){
 function renderCarnet(){
   const counts={};RECIPES.forEach(r=>counts[r.c]=(counts[r.c]||0)+1);
   let h=syncNote()+`<div class="bar"><button class="btn cur" id="add">+ Ajouter une recette</button>${!IN_CLAUDE&&FIREBASE_CONFIG?`<button class="btn alt" id="gofoyer">${getFoyer()?'Foyer partagé ✓':'Partager en famille'}</button>`:''}</div>`;
-  h+=`<div class="chips">${['Tout',...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" data-cat="${esc(c)}">${esc(c)}${c!=='Tout'?' · '+(counts[c]||0):''}</button>`).join('')}</div>`;
-  const inCat=RECIPES.filter(r=>cat==='Tout'||r.c===cat);
+  counts['Ajoutées récemment']=RECIPES.filter(isNew).length;counts['Recettes Insta']=RECIPES.filter(isInsta).length;
+  const SPEC=['Ajoutées récemment','Recettes Insta'];
+  const inC=r=>cat==='Tout'||(cat==='Ajoutées récemment'?isNew(r):cat==='Recettes Insta'?isInsta(r):r.c===cat);
+  h+=`<div class="chips">${['Tout',...SPEC,...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" data-cat="${esc(c)}">${esc(c)}${c!=='Tout'?' · '+(counts[c]||0):''}</button>`).join('')}</div>`;
+  const inCat=RECIPES.filter(inC);
   const subs=[...new Set(inCat.map(r=>r.s).filter(Boolean))];
-  if(cat!=='Tout'&&subs.length>1)h+=`<div class="chips"><span class="clab">Type</span>${['',...subs].map(x=>`<button class="chip sm ${x===sub?'on':''}" data-sub="${esc(x)}">${x?esc(subName(x))+' · '+inCat.filter(r=>r.s===x).length:'Tous'}</button>`).join('')}</div>`;
+  if(cat!=='Tout'&&!SPEC.includes(cat)&&subs.length>1)h+=`<div class="chips"><span class="clab">Type</span>${['',...subs].map(x=>`<button class="chip sm ${x===sub?'on':''}" data-sub="${esc(x)}">${x?esc(subName(x))+' · '+inCat.filter(r=>r.s===x).length:'Tous'}</button>`).join('')}</div>`;
   const pool=inCat.filter(r=>!sub||r.s===sub);
   const tc={};pool.forEach(r=>tagsOf(r).forEach(t=>tc[t]=(tc[t]||0)+1));
   const tl=[...STYLES,'Végétarien','Rapide (30 min)'].filter(t=>tc[t]);
   if(tl.length)h+=`<div class="chips"><span class="clab">Style</span>${['',...tl].map(x=>`<button class="chip sm ${x===sty?'on':''}" data-sty="${esc(x)}">${x?esc(x)+' · '+tc[x]:'Tous'}</button>`).join('')}</div>`;
   let shown=0;
   let lastC='',lastS='';
-  for(const r of RECIPES){
-    if(cat!=='Tout'&&r.c!==cat)continue;
+  const list=cat==='Ajoutées récemment'?[...RECIPES].sort((a,b)=>addedOn(b).localeCompare(addedOn(a))):RECIPES;
+  for(const r of list){
+    if(!inC(r))continue;
     if(sub&&r.s!==sub)continue;
     if(sty&&!tagsOf(r).includes(sty))continue;
     shown++;
@@ -604,6 +611,8 @@ function openRecipe(id){
   <h3>Ingrédients</h3><ul class="ing">${ing||'<li>—</li>'}</ul>
   <h3>Préparation</h3><ol class="st">${prep||'<li>—</li>'}</ol>
   ${(r.n||[]).length?`<h3>Notes</h3><div class="nt">${r.n.map(p=>`<p>${esc(p.replace(/\*\*/g,'').replace(/^\*(.*)\*$/,'$1'))}</p>`).join('')}</div>`:''}
+  ${/^https:\/\//.test(r.src||'')?`<p><a class="btn alt" style="text-decoration:none;display:inline-flex;align-items:center" href="${esc(r.src)}" target="_blank" rel="noopener">${/instagram/i.test(r.src)?'Voir la vidéo Instagram':'Voir la source'}</a></p>`:''}
+  ${addedOn(r)?`<p class="note">Ajoutée le ${esc(addedOn(r).split('-').reverse().join('/'))}</p>`:''}
   ${similarHTML(r)}
   <div class="bar" style="margin-top:28px"><button class="btn" data-edit=""${esc(id)}">Modifier</button>
   <button class="btn alt" data-recent="${esc(id)}">${rec?'✓ Fait le '+esc(ST.recent[id].split('-').reverse().join('/'))+' (annuler)':'Je l\'ai fait récemment'}</button></div>
@@ -627,6 +636,7 @@ function editRecipe(id){
   <p class="note">Rappel : entrées pour 2, plats pour 4, desserts pour 6.</p>
   <label class="f" for="fi">Ingrédients</label><textarea class="fi" id="fi" rows="10" placeholder="500 g de tomates&#10;1 oignon&#10;2 gousses d'ail*">${esc((r.ing||[]).join('\n'))}</textarea>
   <label class="f" for="fp">Préparation</label><textarea class="fi" id="fp" rows="10">${esc((r.prep||[]).join('\n'))}</textarea>
+  <label class="f" for="fsrc">Lien de la source (Instagram, site…)</label><input class="fi" id="fsrc" type="url" value="${esc(r.src||'')}" placeholder="https://www.instagram.com/reel/…">
   <label class="f" for="fn">Notes, astuces, source</label><textarea class="fi" id="fn" rows="4" style="min-height:90px">${esc((r.n||[]).join('\n'))}</textarea>
   <div class="bar" style="margin-top:20px"><button class="btn cur" type="submit">Enregistrer</button>
   ${id?`<button class="btn red" type="button" data-del="${esc(id)}">Supprimer</button>`:''}</div>
@@ -639,7 +649,7 @@ function editRecipe(id){
     let nid=id;
     if(!nid){nid=slug(t);let k=2;while(BYID[nid])nid=slug(t)+'-'+k++}
     const prev=BYID[nid]||{};
-    await saveRecipe({id:nid,t,c:$('#fc').value,s:$('#fs').value.trim(),g:[...document.querySelectorAll('.fsty:checked')].map(x=>x.value),m:$('#fm').value.trim(),d:prev.d||[],ing:lines($('#fi').value),prep:lines($('#fp').value),n:lines($('#fn').value)});
+    await saveRecipe({id:nid,t,c:$('#fc').value,s:$('#fs').value.trim(),g:[...document.querySelectorAll('.fsty:checked')].map(x=>x.value),m:$('#fm').value.trim(),d:prev.d||[],ing:lines($('#fi').value),prep:lines($('#fp').value),n:lines($('#fn').value),src:$('#fsrc').value.trim(),ajout:prev.ajout||today()});
     toast('Recette enregistrée');location.hash='r-'+nid;openRecipe(nid);
   });
 }

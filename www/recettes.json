@@ -1979,6 +1979,42 @@
 ]
 },
 {
+"t": "Spaghetti all'assassina",
+"c": "Plats",
+"s": "Pâtes, riz & gratins",
+"m": "10 min + 20 min · 4 personnes",
+"d": [
+"Les spaghetti cuisent directement dans la poêle avec un bouillon de tomate, sans passer par l'eau : al dente, croustillants par endroits et bien piquants."
+],
+"ing": [
+"400 g de spaghetti",
+"4 c.s. d'huile d'olive",
+"4 gousses d'ail*",
+"1 à 2 piments* (ou 1 c.c. de piment séché)",
+"40 cl de sauce tomate (4 louches)",
+"6 c.s. de concentré de tomate",
+"1,2 L d'eau",
+"Sel, poivre"
+],
+"prep": [
+"Bouillon : porter à ébullition l'eau avec le concentré de tomate, 1 louche de sauce tomate, du sel et du poivre. Le garder bien chaud.",
+"Dans la plus grande poêle possible (ou 2 poêles), chauffer l'huile d'olive. Faire revenir l'ail émincé sans le brûler, puis le piment.",
+"Ajouter le reste de la sauce tomate, puis les spaghetti crus, directement dans la poêle.",
+"Ne plus toucher pendant 3 à 4 min pour qu'ils grillent. À mi-chemin, les retourner pour voir la croûte.",
+"Ajouter une louche de bouillon, laisser griller sans toucher, retourner, et recommencer louche après louche, comme un risotto.",
+"C'est prêt quand il ne reste presque plus de liquide et que la sauce nappe les pâtes."
+],
+"n": [
+"Source : @la_siciliana95880 (Instagram), recette d'origine pour 2, doublée."
+],
+"id": "spaghetti-all-assassina",
+"g": [
+"Italienne"
+],
+"ajout": "2026-12-09",
+"src": "https://www.instagram.com/reel/Dgp-eGQOD6A/"
+},
+{
 "t": "Quiche lorraine",
 "c": "Plats",
 "s": "Tartes & tatins",
