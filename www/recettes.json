@@ -158,6 +158,33 @@
 ]
 },
 {
+"t": "Gazpacho rouge tomate, concombre et St Môret",
+"c": "Entrées",
+"s": "Gazpachos & veloutés froids",
+"m": "10 min + 1 h au frigo · 2 personnes",
+"ing": [
+"4 tomates bien mûres",
+"½ concombre",
+"2 c.s. de St Môret",
+"1 petite gousse d'ail*",
+"1 filet d'huile d'olive",
+"1 trait de vinaigre (ou de jus de citron*)",
+"Quelques feuilles de basilic",
+"Sel, poivre"
+],
+"prep": [
+"Couper les tomates et les ¾ du concombre en morceaux (garder le reste pour la garniture).",
+"Mixer avec le St Môret, l'ail, l'huile, le vinaigre et quelques feuilles de basilic jusqu'à ce que ce soit lisse. Saler, poivrer.",
+"Laisser 1 h au frigo.",
+"Servir avec le reste du concombre en petits dés et le basilic ciselé."
+],
+"id": "gazpacho-rouge-tomate-concombre-et-st-moret",
+"g": [
+"Méditerranée & Orient"
+],
+"ajout": "2026-12-17"
+},
+{
 "t": "Velouté de courgettes froid",
 "c": "Entrées",
 "s": "Gazpachos & veloutés froids",
