@@ -6204,6 +6204,40 @@
 ]
 },
 {
+"t": "Smoothie tropical avocat, mangue et coco",
+"c": "Boissons",
+"s": "Sans alcool · Smoothies",
+"m": "5 min · 2 verres",
+"d": [
+"Un smoothie épais et onctueux grâce à l'avocat, parfumé au gingembre et à la vanille."
+],
+"ing": [
+"½ avocat bien mûr",
+"1 mangue en dés (congelés idéalement)",
+"1 banane",
+"20 cl de lait de coco (allonger d'un peu d'eau si trop épais)",
+"Le jus d'½ citron*",
+"1 cm de gingembre frais râpé",
+"Quelques grains de vanille (ou ½ c.c. d'extrait de vanille)",
+"Glaçons"
+],
+"prep": [
+"Mettre tous les ingrédients dans un blender.",
+"Mixer 1 min jusqu'à ce que ce soit bien onctueux.",
+"Goûter et ajuster le citron ou le gingembre.",
+"Servir bien frais."
+],
+"n": [
+"*Congélation : se congèle environ 1 mois en bac à glaçons ou en petits pots. Remixer avec un peu de lait de coco ou d'eau et un filet de citron.*",
+"*Astuce : congeler mangue et banane en morceaux à l'avance, le smoothie sera plus épais et plus frais.*"
+],
+"id": "smoothie-tropical-avocat-mangue-et-coco",
+"g": [
+"Exotique"
+],
+"ajout": "2026-12-17"
+},
+{
 "t": "Sirop de canne maison",
 "c": "Boissons",
 "s": "Sans alcool · Sirops",
